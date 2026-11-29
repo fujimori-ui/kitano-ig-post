@@ -208,6 +208,60 @@
  "171_komari_kasagi": {
   "shape": "round"
  },
+ "174_mame_yane_kotoba": {
+  "shape": "frame"
+ },
+ "175_miryoku_bankin_kakou": {
+  "badge": "square_blue",
+  "shape": "tilt"
+ },
+ "176_mame_amajimai": {
+  "shape": "rect",
+  "item": "tab",
+  "badge": "circle_blue"
+ },
+ "177_season_fuyu_uchi_tenken": {
+  "shape": "round",
+  "badge": "circle_blue"
+ },
+ "178_miryoku_fukushi_shiten": {
+  "shape": "slant",
+  "item": "card",
+  "badge": "square_blue"
+ },
+ "179_mame_mune_naka": {
+  "shape": "rect",
+  "item": "bar",
+  "badge": "circle_blue"
+ },
+ "180_faq_amadoi_hiyou": {
+  "shape": "slant"
+ },
+ "181_komari_nokisaki_bankin": {
+  "shape": "round"
+ },
+ "182_miryoku_shokunin_team": {
+  "item": "tab",
+  "badge": "square_blue",
+  "shape": "tilt"
+ },
+ "183_mame_shuuri_kiroku": {
+  "shape": "arch",
+  "item": "card",
+  "badge": "circle_blue"
+ },
+ "184_season_namiita_samusa": {
+  "shape": "round"
+ },
+ "185_company_nakama_boshuu": {
+  "shape": "rect",
+  "item": "card",
+  "badge": "circle_yellow"
+ },
+ "186_miryoku_amadoi_souji": {
+  "item": "bar",
+  "badge": "square_blue"
+ },
  "31_season_jikka": {
   "shape": "leaf",
   "item": "outline",

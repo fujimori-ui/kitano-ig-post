@@ -434,10 +434,80 @@
   "start": 13.0,
   "len": 22.5
  },
+ "173_miryoku_ichimai_kara": {
+  "track": "audiostock_41606.mp3",
+  "start": 31.0,
+  "len": 10.5
+ },
+ "174_mame_yane_kotoba": {
+  "track": "audiostock_41613.mp3",
+  "start": 86.0,
+  "len": 9.7
+ },
+ "175_miryoku_bankin_kakou": {
+  "track": "audiostock_41606.mp3",
+  "start": 35.5,
+  "len": 10.5
+ },
+ "176_mame_amajimai": {
+  "track": "audiostock_1085297.mp3",
+  "start": 15.0,
+  "len": 10.0
+ },
+ "177_season_fuyu_uchi_tenken": {
+  "track": "audiostock_41613.mp3",
+  "start": 91.0,
+  "len": 9.2
+ },
+ "178_miryoku_fukushi_shiten": {
+  "track": "audiostock_1085297.mp3",
+  "start": 15.5,
+  "len": 9.5
+ },
+ "179_mame_mune_naka": {
+  "track": "audiostock_41613.mp3",
+  "start": 96.0,
+  "len": 9.0
+ },
  "17_komari_bankin": {
   "track": "audiostock_41606.mp3",
   "start": 202.5,
   "len": 8.5
+ },
+ "180_faq_amadoi_hiyou": {
+  "track": "audiostock_1085297.mp3",
+  "start": 14.0,
+  "len": 10.5
+ },
+ "181_komari_nokisaki_bankin": {
+  "track": "audiostock_41613.mp3",
+  "start": 64.5,
+  "len": 10.5
+ },
+ "182_miryoku_shokunin_team": {
+  "track": "audiostock_1085297.mp3",
+  "start": 16.5,
+  "len": 10.5
+ },
+ "183_mame_shuuri_kiroku": {
+  "track": "audiostock_41613.mp3",
+  "start": 18.0,
+  "len": 8.5
+ },
+ "184_season_namiita_samusa": {
+  "track": "audiostock_1085297.mp3",
+  "start": 17.5,
+  "len": 9.0
+ },
+ "185_company_nakama_boshuu": {
+  "track": "audiostock_41606.mp3",
+  "start": 26.5,
+  "len": 8.0
+ },
+ "186_miryoku_amadoi_souji": {
+  "track": "audiostock_41613.mp3",
+  "start": 22.5,
+  "len": 10.5
  },
  "18_komari_namiita": {
   "track": "audiostock_1085297.mp3",

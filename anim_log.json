@@ -559,6 +559,146 @@
   "speed": 1.0,
   "extra": 0
  },
+ "173_miryoku_ichimai_kara": {
+  "family": "diag",
+  "head": "slide_l",
+  "foot": "fade_in",
+  "big": "zoom",
+  "small": "pop",
+  "order": "top",
+  "speed": 0.8,
+  "extra": 2.5
+ },
+ "174_mame_yane_kotoba": {
+  "family": "zigzag",
+  "head": "fade",
+  "foot": "fade_in",
+  "big": "curtain",
+  "small": "fade",
+  "order": "big_first",
+  "speed": 1.25,
+  "extra": 0
+ },
+ "175_miryoku_bankin_kakou": {
+  "family": "tiles",
+  "head": "fade",
+  "foot": "slide_l",
+  "big": "wipe_r",
+  "small": "slide_r",
+  "order": "big_first",
+  "speed": 0.8,
+  "extra": 2.5
+ },
+ "176_mame_amajimai": {
+  "family": "iris",
+  "head": "down",
+  "foot": "slide_r",
+  "big": "wipe",
+  "small": "wipe_flat",
+  "order": "small_first",
+  "speed": 1.0,
+  "extra": 2.0
+ },
+ "177_season_fuyu_uchi_tenken": {
+  "family": "zigzag",
+  "head": "slide_l",
+  "foot": "slide_r",
+  "big": "slide_l",
+  "small": "fade",
+  "order": "top",
+  "speed": 1.25,
+  "extra": 1.0
+ },
+ "178_miryoku_fukushi_shiten": {
+  "family": "diag",
+  "head": "fade",
+  "foot": "fade_in",
+  "big": "curtain",
+  "small": "slide_l",
+  "order": "big_first",
+  "speed": 1.25,
+  "extra": 1.5
+ },
+ "179_mame_mune_naka": {
+  "family": "photo_first",
+  "head": "down",
+  "foot": "fade_in",
+  "big": "wipe",
+  "small": "pop",
+  "order": "small_first",
+  "speed": 1.0,
+  "extra": 1.0
+ },
+ "180_faq_amadoi_hiyou": {
+  "family": "tiles",
+  "head": "down",
+  "foot": "slide_r",
+  "big": "slide_l",
+  "small": "wipe_flat",
+  "order": "big_first",
+  "speed": 0.8,
+  "extra": 2.5
+ },
+ "181_komari_nokisaki_bankin": {
+  "family": "iris",
+  "head": "slide_l",
+  "foot": "slide_r",
+  "big": "curtain",
+  "small": "fade",
+  "order": "top",
+  "speed": 1.25,
+  "extra": 2.5
+ },
+ "182_miryoku_shokunin_team": {
+  "family": "tiles",
+  "head": "slide_l",
+  "foot": "slide_l",
+  "big": "blinds",
+  "small": "wipe_flat",
+  "order": "big_first",
+  "speed": 0.8,
+  "extra": 2.5
+ },
+ "183_mame_shuuri_kiroku": {
+  "family": "iris",
+  "head": "slide_l",
+  "foot": "slide_r",
+  "big": "zoom",
+  "small": "slide_r",
+  "order": "top",
+  "speed": 1.0,
+  "extra": 0.5
+ },
+ "184_season_namiita_samusa": {
+  "family": "diag",
+  "head": "down",
+  "foot": "fade_in",
+  "big": "wipe",
+  "small": "slide_l",
+  "order": "small_first",
+  "speed": 1.25,
+  "extra": 1.0
+ },
+ "185_company_nakama_boshuu": {
+  "family": "diag",
+  "head": "fade",
+  "foot": "slide_l",
+  "big": "zoom",
+  "small": "pop",
+  "order": "big_first",
+  "speed": 1.25,
+  "extra": 0
+ },
+ "186_miryoku_amadoi_souji": {
+  "family": "scan_zoom",
+  "head": "fade",
+  "foot": "slide_l",
+  "big": "curtain",
+  "small": "down",
+  "order": "big_first",
+  "speed": 1.25,
+  "extra": 2.5
+ },
  "20_mame_noboranai": {
   "head": "fade",
   "foot": "fade_in",
