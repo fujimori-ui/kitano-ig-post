@@ -1234,6 +1234,21 @@
    },
    "wp": "https://www.kashiba-yanereform.com/news/ig-120-miryoku-nattoku-kouji/",
    "wp_id": 426
+  },
+  "55_company_yane_jumyou": {
+   "date": "2026-11-29 20:04",
+   "media_id": "18223143001344735",
+   "url": "https://www.instagram.com/reel/DgUrfe7tXz_/",
+   "category": "company",
+   "slot": "evening",
+   "gbp_post": {
+    "name": "accounts/117464630818381172478/locations/1380594875886825358/localPosts/7625003241124756747",
+    "state": "PROCESSING",
+    "url": "https://local.google.com/place?id=6100690049524066194&use=posts&lpsid=CAIQACoeChxtc3BfaDpBaGNvdUpxMkcxQzhQOG5keTVnOVR3",
+    "date": "2026-11-29 20:04"
+   },
+   "wp": "https://www.kashiba-yanereform.com/news/ig-55-company-yane-jumyou/",
+   "wp_id": 428
   }
  },
  "replaced": {
