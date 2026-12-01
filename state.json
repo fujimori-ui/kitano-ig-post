@@ -1294,6 +1294,21 @@
    },
    "wp": "https://www.kashiba-yanereform.com/news/ig-121-miryoku-dougyou-hyouban/",
    "wp_id": 434
+  },
+  "180_faq_amadoi_hiyou": {
+   "date": "2026-12-01 20:05",
+   "media_id": "18364224577223582",
+   "url": "https://www.instagram.com/reel/DgZ1LIcBB7q/",
+   "category": "company",
+   "slot": "evening",
+   "gbp_post": {
+    "name": "accounts/117464630818381172478/locations/1380594875886825358/localPosts/1847730950768176500",
+    "state": "PROCESSING",
+    "url": "https://local.google.com/place?id=6100690049524066194&use=posts&lpsid=CAIQACoeChxtc3BfaDpfZkFjZVFIN2kxRC1fUlBNYUhNZUZR",
+    "date": "2026-12-01 20:05"
+   },
+   "wp": "https://www.kashiba-yanereform.com/news/ig-180-faq-amadoi-hiyou/",
+   "wp_id": 436
   }
  },
  "replaced": {
