@@ -1339,6 +1339,21 @@
    },
    "wp": "https://www.kashiba-yanereform.com/news/ig-122-miryoku-furui-yane/",
    "wp_id": 442
+  },
+  "185_company_nakama_boshuu": {
+   "date": "2026-12-03 07:12",
+   "media_id": "17951177847072017",
+   "url": "https://www.instagram.com/reel/DgdmQ9nBtaQ/",
+   "category": "company",
+   "slot": "morning",
+   "gbp_post": {
+    "name": "accounts/117464630818381172478/locations/1380594875886825358/localPosts/78038623939427462",
+    "state": "PROCESSING",
+    "url": "https://local.google.com/place?id=6100690049524066194&use=posts&lpsid=CAIQACoeChxtc3BfaDpRZkEzb2ZOSVpxbEVIWWNOaTRtLU9R",
+    "date": "2026-12-03 07:12"
+   },
+   "wp": "https://www.kashiba-yanereform.com/news/ig-185-company-nakama-boshuu/",
+   "wp_id": 444
   }
  },
  "replaced": {
