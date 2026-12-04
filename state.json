@@ -1384,6 +1384,21 @@
    },
    "wp": "https://www.kashiba-yanereform.com/news/ig-123-miryoku-omoidasu-mise/",
    "wp_id": 448
+  },
+  "68_faq_tanomikata": {
+   "date": "2026-12-04 20:04",
+   "media_id": "17975729232190761",
+   "url": "https://www.instagram.com/reel/Dghja5Wz2SV/",
+   "category": "company",
+   "slot": "evening",
+   "gbp_post": {
+    "name": "accounts/117464630818381172478/locations/1380594875886825358/localPosts/7305801428342252183",
+    "state": "PROCESSING",
+    "url": "https://local.google.com/place?id=6100690049524066194&use=posts&lpsid=CAIQACoeChxtc3BfaDpzSTI5RDV2Nkd2aVNwVnZCV2JSOVRR",
+    "date": "2026-12-04 20:04"
+   },
+   "wp": "https://www.kashiba-yanereform.com/news/ig-68-faq-tanomikata/",
+   "wp_id": 450
   }
  },
  "replaced": {
