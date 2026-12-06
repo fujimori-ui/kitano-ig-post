@@ -509,15 +509,85 @@
   "start": 22.5,
   "len": 10.5
  },
+ "187_miryoku_yane_shurui": {
+  "track": "audiostock_41606.mp3",
+  "start": 60.0,
+  "len": 8.5
+ },
+ "188_mame_geya": {
+  "track": "audiostock_41613.mp3",
+  "start": 31.5,
+  "len": 10.5
+ },
+ "189_season_kyoufuu_mae": {
+  "track": "audiostock_41606.mp3",
+  "start": 64.0,
+  "len": 8.5
+ },
  "18_komari_namiita": {
   "track": "audiostock_1085297.mp3",
   "start": 45.0,
   "len": 10.0
  },
+ "190_mame_totan_kugi": {
+  "track": "audiostock_41613.mp3",
+  "start": 81.0,
+  "len": 8.2
+ },
+ "191_faq_sumi_nagara": {
+  "track": "audiostock_41606.mp3",
+  "start": 40.0,
+  "len": 9.5
+ },
+ "192_mame_sain_genin": {
+  "track": "audiostock_1085297.mp3",
+  "start": 19.0,
+  "len": 11.0
+ },
+ "193_komari_kabegiwa": {
+  "track": "audiostock_41613.mp3",
+  "start": 27.0,
+  "len": 10.5
+ },
+ "194_mame_ashiba": {
+  "track": "audiostock_41606.mp3",
+  "start": 68.0,
+  "len": 9.5
+ },
+ "195_miryoku_tanki_kouji": {
+  "track": "audiostock_1085297.mp3",
+  "start": 18.0,
+  "len": 9.0
+ },
+ "196_mame_hiyou_kimaru": {
+  "track": "audiostock_41613.mp3",
+  "start": 113.5,
+  "len": 8.0
+ },
+ "197_season_ochiba_ato": {
+  "track": "audiostock_1085297.mp3",
+  "start": 20.0,
+  "len": 9.5
+ },
+ "198_mame_hisashi_yakuwari": {
+  "track": "audiostock_41613.mp3",
+  "start": 117.5,
+  "len": 9.0
+ },
+ "199_mame_mizu_nagare": {
+  "track": "audiostock_1085297.mp3",
+  "start": 21.0,
+  "len": 10.2
+ },
  "19_mame_timing": {
   "track": "audiostock_41606.mp3",
   "start": 172.5,
   "len": 9.0
+ },
+ "200_mame_slate_toha": {
+  "track": "audiostock_41613.mp3",
+  "start": 122.0,
+  "len": 9.5
  },
  "20_mame_noboranai": {
   "track": "audiostock_1085297.mp3",

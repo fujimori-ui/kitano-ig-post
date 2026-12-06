@@ -262,6 +262,60 @@
   "item": "bar",
   "badge": "square_blue"
  },
+ "187_miryoku_yane_shurui": {
+  "shape": "rect"
+ },
+ "188_mame_geya": {
+  "shape": "slant",
+  "item": "tab",
+  "badge": "circle_blue"
+ },
+ "189_season_kyoufuu_mae": {
+  "badge": "circle_blue"
+ },
+ "190_mame_totan_kugi": {
+  "item": "bar",
+  "badge": "square_blue",
+  "shape": "arch"
+ },
+ "191_faq_sumi_nagara": {
+  "shape": "slant",
+  "item": "bar",
+  "badge": "square_blue"
+ },
+ "192_mame_sain_genin": {
+  "shape": "tilt"
+ },
+ "193_komari_kabegiwa": {
+  "shape": "rect"
+ },
+ "194_mame_ashiba": {
+  "shape": "rect",
+  "item": "tab",
+  "badge": "circle_blue"
+ },
+ "195_miryoku_tanki_kouji": {
+  "shape": "round",
+  "item": "card",
+  "badge": "square_blue"
+ },
+ "197_season_ochiba_ato": {
+  "shape": "frame"
+ },
+ "198_mame_hisashi_yakuwari": {
+  "shape": "arch",
+  "item": "card",
+  "badge": "square_blue"
+ },
+ "199_mame_mizu_nagare": {
+  "shape": "round",
+  "badge": "circle_blue"
+ },
+ "200_mame_slate_toha": {
+  "shape": "rect",
+  "item": "bar",
+  "badge": "square_blue"
+ },
  "31_season_jikka": {
   "shape": "leaf",
   "item": "outline",
