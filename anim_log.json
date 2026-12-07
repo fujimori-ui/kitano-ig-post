@@ -270,24 +270,26 @@
   "extra": 2.0
  },
  "140_miryoku_tosou_muri_shinai": {
-  "family": "iris",
+  "family": "shutter",
   "head": "down",
   "foot": "slide_l",
-  "big": "blinds",
+  "big": "zoom",
   "small": "slide_r",
   "order": "top",
   "speed": 1.25,
-  "extra": 3.0
+  "extra": 3.0,
+  "end": "shine"
  },
  "142_miryoku_saihatsu_amamori": {
-  "family": "tiles",
+  "family": "colorwipe",
   "head": "slide_l",
   "foot": "slide_r",
-  "big": "wipe",
+  "big": "wipe_r",
   "small": "wipe_flat",
   "order": "small_first",
-  "speed": 1.0,
-  "extra": 0
+  "speed": 1.25,
+  "extra": 1.0,
+  "end": "shine"
  },
  "143_mame_nokiura_shimi": {
   "family": "tiles",
@@ -310,14 +312,15 @@
   "extra": 3.0
  },
  "145_miryoku_yosan_soudan": {
-  "family": "blocks",
+  "family": "photo_first",
   "head": "fade",
   "foot": "fade_in",
-  "big": "slide_l",
-  "small": "slide_l",
-  "order": "top",
-  "speed": 1.0,
-  "extra": 2.5
+  "big": "zoom",
+  "small": "fade",
+  "order": "big_first",
+  "speed": 0.8,
+  "extra": 2.5,
+  "end": "shine"
  },
  "146_mame_kabe_tsunagime": {
   "family": "iris",
@@ -340,14 +343,15 @@
   "extra": 1.0
  },
  "148_miryoku_kaisha_souko": {
-  "family": "zigzag",
+  "family": "shutter",
   "head": "down",
-  "foot": "slide_r",
+  "foot": "slide_l",
   "big": "curtain",
-  "small": "wipe_flat",
+  "small": "pop",
   "order": "small_first",
   "speed": 0.8,
-  "extra": 0
+  "extra": 0,
+  "end": "still"
  },
  "149_mame_amamori_shirabekata": {
   "family": "photo_first",
@@ -370,14 +374,15 @@
   "extra": 1.5
  },
  "151_miryoku_hosho_futatsu": {
-  "family": "blocks",
+  "family": "iris",
   "head": "fade",
-  "foot": "fade_in",
+  "foot": "slide_r",
   "big": "zoom",
-  "small": "pop",
-  "order": "top",
-  "speed": 1.0,
-  "extra": 3.0
+  "small": "slide_r",
+  "order": "small_first",
+  "speed": 0.8,
+  "extra": 1.0,
+  "end": "zoom"
  },
  "152_season_fuyu_toutai": {
   "family": "blocks",
@@ -390,14 +395,15 @@
   "extra": 2.0
  },
  "153_miryoku_ikaseru_mono": {
-  "family": "zigzag",
+  "family": "zoom_out",
   "head": "slide_l",
-  "foot": "slide_l",
-  "big": "wipe_r",
-  "small": "fade",
-  "order": "small_first",
+  "foot": "slide_r",
+  "big": "wipe",
+  "small": "wipe_flat",
+  "order": "big_first",
   "speed": 1.25,
-  "extra": 3.0
+  "extra": 3.0,
+  "end": "still"
  },
  "154_mame_amadoi_nai_to": {
   "family": "photo_first",
@@ -420,104 +426,114 @@
   "extra": 2.5
  },
  "158_miryoku_ame_no_hi_tenken": {
-  "family": "blocks",
+  "family": "diag",
   "head": "down",
   "foot": "fade_in",
-  "big": "zoom",
-  "small": "slide_l",
-  "order": "top",
-  "speed": 0.8,
-  "extra": 0
- },
- "159_miryoku_kakaritsuke": {
-  "family": "scan_zoom",
-  "head": "slide_l",
-  "foot": "slide_l",
-  "big": "blinds",
-  "small": "down",
-  "order": "small_first",
-  "speed": 1.25,
-  "extra": 1.0
- },
- "160_mame_keraba_toha": {
-  "family": "iris",
-  "head": "down",
-  "foot": "slide_l",
   "big": "blinds",
   "small": "pop",
   "order": "top",
-  "speed": 0.8,
-  "extra": 1.0
+  "speed": 1.0,
+  "extra": 0.5,
+  "end": "zoom"
  },
- "161_mame_yane_koubai": {
-  "family": "scan_zoom",
-  "head": "slide_l",
+ "159_miryoku_kakaritsuke": {
+  "family": "photo_first",
+  "head": "down",
   "foot": "fade_in",
   "big": "zoom",
+  "small": "down",
+  "order": "small_first",
+  "speed": 0.8,
+  "extra": 1.0,
+  "end": "still"
+ },
+ "160_mame_keraba_toha": {
+  "family": "focus_pull",
+  "head": "slide_l",
+  "foot": "slide_r",
+  "big": "slide_l",
   "small": "wipe_flat",
   "order": "big_first",
   "speed": 1.0,
-  "extra": 0.5
+  "extra": 1.0,
+  "end": "zoom"
+ },
+ "161_mame_yane_koubai": {
+  "family": "zoom_out",
+  "head": "fade",
+  "foot": "fade_in",
+  "big": "blinds",
+  "small": "fade",
+  "order": "big_first",
+  "speed": 0.8,
+  "extra": 1.5,
+  "end": "zoom"
  },
  "162_mame_kawara_shurui": {
   "family": "blocks",
   "head": "fade",
   "foot": "slide_l",
   "big": "slide_l",
-  "small": "slide_r",
-  "order": "top",
-  "speed": 0.8,
-  "extra": 3.0
+  "small": "pop",
+  "order": "small_first",
+  "speed": 1.0,
+  "extra": 1.0,
+  "end": "zoom"
  },
  "163_mame_morai_sabi": {
-  "family": "iris",
+  "family": "zigzag",
   "head": "down",
-  "foot": "slide_r",
-  "big": "zoom",
-  "small": "fade",
-  "order": "small_first",
-  "speed": 1.25,
-  "extra": 2.5
+  "foot": "fade_in",
+  "big": "blinds",
+  "small": "slide_r",
+  "order": "top",
+  "speed": 1.0,
+  "extra": 0.5,
+  "end": "zoom"
  },
  "164_mame_amadoi_katachi": {
-  "family": "blocks",
+  "family": "focus_items",
   "head": "slide_l",
-  "foot": "slide_l",
+  "foot": "slide_r",
   "big": "wipe_r",
-  "small": "down",
+  "small": "wipe_flat",
   "order": "top",
   "speed": 1.25,
-  "extra": 0
+  "extra": 2.0,
+  "end": "still"
  },
  "165_mame_koyaura_kanki": {
-  "family": "focus_items",
+  "family": "tiles",
   "head": "down",
-  "foot": "slide_l",
-  "big": "slide_l",
+  "foot": "fade_in",
+  "big": "blinds",
   "small": "fade",
   "order": "big_first",
   "speed": 1.0,
-  "extra": 2.5
+  "extra": 2.5,
+  "end": "shine"
  },
  "166_season_yuki_no_hi": {
-  "family": "photo_first",
+  "family": "scan_zoom",
   "head": "fade",
-  "foot": "slide_r",
+  "foot": "slide_l",
   "big": "curtain",
-  "small": "wipe_flat",
+  "small": "slide_l",
   "order": "top",
-  "speed": 0.8,
-  "extra": 3.0
+  "speed": 1.25,
+  "extra": 0,
+  "end": "still"
  },
  "167_season_oosouji_shinai": {
-  "family": "focus_items",
-  "head": "down",
+  "family": "zigzag",
+  "head": "slide_l",
   "foot": "slide_r",
   "big": "wipe",
-  "small": "slide_r",
+  "small": "fade",
   "order": "big_first",
-  "speed": 1.0,
-  "extra": 1.5
+  "speed": 1.25,
+  "extra": 1.5,
+  "end": "shine"
  },
  "168_faq_tenken_junbi": {
   "family": "blocks",
@@ -560,74 +576,81 @@
   "extra": 0
  },
  "173_miryoku_ichimai_kara": {
-  "family": "diag",
+  "family": "colorwipe",
   "head": "slide_l",
   "foot": "fade_in",
-  "big": "zoom",
+  "big": "blinds",
   "small": "pop",
   "order": "top",
-  "speed": 0.8,
-  "extra": 2.5
+  "speed": 1.0,
+  "extra": 2.5,
+  "end": "still"
  },
  "174_mame_yane_kotoba": {
-  "family": "zigzag",
-  "head": "fade",
-  "foot": "fade_in",
-  "big": "curtain",
-  "small": "fade",
-  "order": "big_first",
-  "speed": 1.25,
-  "extra": 0
- },
- "175_miryoku_bankin_kakou": {
-  "family": "tiles",
+  "family": "push",
   "head": "fade",
   "foot": "slide_l",
+  "big": "curtain",
+  "small": "slide_l",
+  "order": "big_first",
+  "speed": 1.25,
+  "extra": 0,
+  "end": "shine"
+ },
+ "175_miryoku_bankin_kakou": {
+  "family": "spotlight",
+  "head": "fade",
+  "foot": "slide_r",
   "big": "wipe_r",
   "small": "slide_r",
   "order": "big_first",
   "speed": 0.8,
-  "extra": 2.5
+  "extra": 2.5,
+  "end": "still"
  },
  "176_mame_amajimai": {
-  "family": "iris",
+  "family": "focus_pull",
   "head": "down",
   "foot": "slide_r",
   "big": "wipe",
   "small": "wipe_flat",
   "order": "small_first",
-  "speed": 1.0,
-  "extra": 2.0
+  "speed": 0.8,
+  "extra": 2.0,
+  "end": "shine"
  },
  "177_season_fuyu_uchi_tenken": {
-  "family": "zigzag",
-  "head": "slide_l",
-  "foot": "slide_r",
+  "family": "split",
+  "head": "fade",
+  "foot": "slide_l",
   "big": "slide_l",
   "small": "fade",
   "order": "top",
   "speed": 1.25,
-  "extra": 1.0
+  "extra": 1.0,
+  "end": "zoom"
  },
  "178_miryoku_fukushi_shiten": {
-  "family": "diag",
-  "head": "fade",
+  "family": "shutter",
+  "head": "slide_l",
   "foot": "fade_in",
   "big": "curtain",
   "small": "slide_l",
   "order": "big_first",
-  "speed": 1.25,
-  "extra": 1.5
+  "speed": 1.0,
+  "extra": 2.0,
+  "end": "still"
  },
  "179_mame_mune_naka": {
-  "family": "photo_first",
+  "family": "scan_zoom",
   "head": "down",
   "foot": "fade_in",
   "big": "wipe",
   "small": "pop",
   "order": "small_first",
-  "speed": 1.0,
-  "extra": 1.0
+  "speed": 1.25,
+  "extra": 0,
+  "end": "shine"
  },
  "180_faq_amadoi_hiyou": {
   "family": "tiles",
@@ -650,34 +673,37 @@
   "extra": 2.5
  },
  "182_miryoku_shokunin_team": {
-  "family": "tiles",
+  "family": "zoom_out",
   "head": "slide_l",
-  "foot": "slide_l",
+  "foot": "slide_r",
   "big": "blinds",
   "small": "wipe_flat",
   "order": "big_first",
   "speed": 0.8,
-  "extra": 2.5
+  "extra": 2.5,
+  "end": "zoom"
  },
  "183_mame_shuuri_kiroku": {
-  "family": "iris",
-  "head": "slide_l",
-  "foot": "slide_r",
-  "big": "zoom",
-  "small": "slide_r",
+  "family": "door",
+  "head": "fade",
+  "foot": "slide_l",
+  "big": "slide_l",
+  "small": "fade",
   "order": "top",
-  "speed": 1.0,
-  "extra": 0.5
+  "speed": 0.8,
+  "extra": 0.5,
+  "end": "still"
  },
  "184_season_namiita_samusa": {
-  "family": "diag",
+  "family": "colorwipe",
   "head": "down",
-  "foot": "fade_in",
-  "big": "wipe",
-  "small": "slide_l",
+  "foot": "slide_l",
+  "big": "zoom",
+  "small": "down",
   "order": "small_first",
   "speed": 1.25,
-  "extra": 1.0
+  "extra": 0.5,
+  "end": "shine"
  },
  "185_company_nakama_boshuu": {
   "family": "diag",
@@ -690,54 +716,59 @@
   "extra": 0
  },
  "186_miryoku_amadoi_souji": {
-  "family": "scan_zoom",
-  "head": "fade",
-  "foot": "slide_l",
+  "family": "tiles",
+  "head": "slide_l",
+  "foot": "fade_in",
   "big": "curtain",
-  "small": "down",
-  "order": "big_first",
-  "speed": 1.25,
-  "extra": 2.5
+  "small": "slide_l",
+  "order": "top",
+  "speed": 1.0,
+  "extra": 1.5,
+  "end": "zoom"
  },
  "187_miryoku_yane_shurui": {
-  "family": "zigzag",
+  "family": "push",
   "head": "down",
-  "foot": "fade_in",
-  "big": "slide_l",
+  "foot": "slide_r",
+  "big": "blinds",
   "small": "pop",
-  "order": "top",
+  "order": "big_first",
   "speed": 0.8,
-  "extra": 0.5
+  "extra": 0.5,
+  "end": "zoom"
  },
  "188_mame_geya": {
-  "family": "photo_first",
-  "head": "slide_l",
+  "family": "iris",
+  "head": "fade",
   "foot": "slide_r",
-  "big": "zoom",
+  "big": "wipe_r",
   "small": "wipe_flat",
   "order": "big_first",
-  "speed": 1.0,
-  "extra": 2.5
+  "speed": 0.8,
+  "extra": 2.5,
+  "end": "still"
  },
  "189_season_kyoufuu_mae": {
-  "family": "iris",
+  "family": "split",
   "head": "slide_l",
-  "foot": "fade_in",
-  "big": "wipe",
-  "small": "slide_l",
+  "foot": "slide_l",
+  "big": "zoom",
+  "small": "fade",
   "order": "small_first",
   "speed": 1.25,
-  "extra": 0.5
+  "extra": 0.5,
+  "end": "still"
  },
  "190_mame_totan_kugi": {
-  "family": "zigzag",
+  "family": "focus_pull",
   "head": "down",
   "foot": "fade_in",
   "big": "curtain",
   "small": "pop",
   "order": "top",
   "speed": 1.25,
-  "extra": 0
+  "extra": 0,
+  "end": "shine"
  },
  "191_faq_sumi_nagara": {
   "family": "zigzag",
@@ -755,9 +786,10 @@
   "foot": "slide_r",
   "big": "blinds",
   "small": "slide_r",
-  "order": "small_first",
-  "speed": 1.0,
-  "extra": 2.5
+  "order": "big_first",
+  "speed": 0.8,
+  "extra": 3.0,
+  "end": "still"
  },
  "193_komari_kabegiwa": {
   "family": "tiles",
@@ -770,74 +802,81 @@
   "extra": 2.5
  },
  "194_mame_ashiba": {
-  "family": "tiles",
+  "family": "marker",
   "head": "fade",
-  "foot": "slide_l",
+  "foot": "fade_in",
   "big": "slide_l",
   "small": "down",
-  "order": "big_first",
-  "speed": 0.8,
-  "extra": 1.5
+  "order": "top",
+  "speed": 1.0,
+  "extra": 1.5,
+  "end": "shine"
  },
  "195_miryoku_tanki_kouji": {
-  "family": "tiles",
-  "head": "fade",
-  "foot": "slide_l",
-  "big": "wipe_r",
-  "small": "fade",
-  "order": "big_first",
-  "speed": 0.8,
-  "extra": 1.0
- },
- "196_mame_hiyou_kimaru": {
-  "family": "scan_zoom",
+  "family": "spotlight",
   "head": "slide_l",
-  "foot": "slide_l",
-  "big": "wipe",
-  "small": "wipe_flat",
-  "order": "small_first",
-  "speed": 1.0,
-  "extra": 0
- },
- "197_season_ochiba_ato": {
-  "family": "focus_items",
-  "head": "down",
   "foot": "fade_in",
-  "big": "curtain",
-  "small": "fade",
-  "order": "top",
-  "speed": 1.25,
-  "extra": 1.5
- },
- "198_mame_hisashi_yakuwari": {
-  "family": "blocks",
-  "head": "fade",
-  "foot": "slide_r",
-  "big": "zoom",
-  "small": "slide_r",
-  "order": "small_first",
-  "speed": 0.8,
-  "extra": 1.0
- },
- "199_mame_mizu_nagare": {
-  "family": "zigzag",
-  "head": "down",
-  "foot": "slide_r",
-  "big": "wipe_r",
-  "small": "pop",
-  "order": "big_first",
-  "speed": 1.25,
-  "extra": 2.0
- },
- "200_mame_slate_toha": {
-  "family": "tiles",
-  "head": "slide_l",
-  "foot": "slide_l",
   "big": "wipe",
   "small": "slide_l",
-  "order": "big_first",
+  "order": "top",
   "speed": 1.0,
-  "extra": 1.5
+  "extra": 1.0,
+  "end": "shine"
+ },
+ "196_mame_hiyou_kimaru": {
+  "family": "tiles",
+  "head": "slide_l",
+  "foot": "slide_l",
+  "big": "zoom",
+  "small": "wipe_flat",
+  "order": "small_first",
+  "speed": 0.8,
+  "extra": 2.0,
+  "end": "still"
+ },
+ "197_season_ochiba_ato": {
+  "family": "diag",
+  "head": "down",
+  "foot": "slide_r",
+  "big": "curtain",
+  "small": "fade",
+  "order": "small_first",
+  "speed": 1.25,
+  "extra": 3.0,
+  "end": "shine"
+ },
+ "198_mame_hisashi_yakuwari": {
+  "family": "focus_items",
+  "head": "fade",
+  "foot": "slide_l",
+  "big": "wipe_r",
+  "small": "slide_r",
+  "order": "big_first",
+  "speed": 1.25,
+  "extra": 0.5,
+  "end": "zoom"
+ },
+ "199_mame_mizu_nagare": {
+  "family": "push",
+  "head": "down",
+  "foot": "fade_in",
+  "big": "wipe",
+  "small": "pop",
+  "order": "top",
+  "speed": 1.0,
+  "extra": 1.5,
+  "end": "still"
+ },
+ "200_mame_slate_toha": {
+  "family": "shutter",
+  "head": "slide_l",
+  "foot": "fade_in",
+  "big": "zoom",
+  "small": "slide_l",
+  "order": "big_first",
+  "speed": 0.8,
+  "extra": 1.5,
+  "end": "shine"
  },
  "20_mame_noboranai": {
   "head": "fade",
@@ -940,14 +979,15 @@
   "extra": 1.5
  },
  "31_season_jikka": {
-  "family": "focus_items",
-  "head": "fade",
-  "foot": "fade_in",
-  "big": "curtain",
-  "small": "pop",
-  "order": "big_first",
+  "family": "zigzag",
+  "head": "slide_l",
+  "foot": "slide_r",
+  "big": "slide_l",
+  "small": "down",
+  "order": "small_first",
   "speed": 0.8,
-  "extra": 0
+  "extra": 0,
+  "end": "still"
  },
  "32_mame_cooling_off": {
   "family": "scan_zoom",
@@ -1030,14 +1070,15 @@
   "extra": 2.5
  },
  "43_blog_shimi": {
-  "family": "diag",
-  "head": "down",
-  "foot": "slide_r",
+  "family": "colorwipe",
+  "head": "fade",
+  "foot": "slide_l",
   "big": "curtain",
-  "small": "fade",
+  "small": "slide_r",
   "order": "big_first",
-  "speed": 0.8,
-  "extra": 0
+  "speed": 1.25,
+  "extra": 0,
+  "end": "zoom"
  },
  "44_news_toiawase57": {
   "family": "blocks",
@@ -1090,44 +1131,48 @@
   "extra": 0.5
  },
  "50_mame_amamori_genin": {
-  "family": "focus_items",
-  "head": "slide_l",
-  "foot": "slide_l",
-  "big": "wipe",
-  "small": "pop",
-  "order": "big_first",
-  "speed": 1.25,
-  "extra": 3.0
- },
- "51_mame_cover_fukikae": {
   "family": "iris",
-  "head": "slide_l",
+  "head": "down",
   "foot": "slide_l",
   "big": "wipe_r",
-  "small": "down",
-  "order": "big_first",
-  "speed": 1.25,
-  "extra": 3.0
+  "small": "fade",
+  "order": "top",
+  "speed": 1.0,
+  "extra": 1.5,
+  "end": "still"
  },
- "52_mame_koke": {
-  "family": "focus_items",
+ "51_mame_cover_fukikae": {
+  "family": "split",
   "head": "fade",
-  "foot": "slide_r",
-  "big": "blinds",
+  "foot": "fade_in",
+  "big": "zoom",
   "small": "slide_l",
   "order": "big_first",
+  "speed": 1.25,
+  "extra": 1.5,
+  "end": "zoom"
+ },
+ "52_mame_koke": {
+  "family": "door",
+  "head": "slide_l",
+  "foot": "slide_r",
+  "big": "slide_l",
+  "small": "down",
+  "order": "small_first",
   "speed": 0.8,
-  "extra": 2.0
+  "extra": 2.0,
+  "end": "still"
  },
  "53_mame_shikkui": {
   "family": "blocks",
-  "head": "fade",
-  "foot": "slide_r",
-  "big": "curtain",
-  "small": "slide_l",
+  "head": "slide_l",
+  "foot": "slide_l",
+  "big": "blinds",
+  "small": "pop",
   "order": "small_first",
-  "speed": 0.8,
-  "extra": 0
+  "speed": 1.0,
+  "extra": 3.0,
+  "end": "zoom"
  },
  "54_komari_mune_bankin_sabi": {
   "head": "slide_l",
@@ -1150,74 +1195,81 @@
   "extra": 1.0
  },
  "56_mame_amadoi_buhin": {
-  "family": "iris",
+  "family": "tiles",
   "head": "down",
   "foot": "fade_in",
-  "big": "zoom",
+  "big": "wipe_r",
   "small": "fade",
   "order": "top",
   "speed": 0.8,
-  "extra": 1.0
+  "extra": 1.0,
+  "end": "shine"
  },
  "57_mame_yane_miwake": {
-  "family": "focus_items",
-  "head": "fade",
-  "foot": "slide_r",
-  "big": "wipe",
-  "small": "slide_l",
-  "order": "small_first",
-  "speed": 0.8,
-  "extra": 1.0
- },
- "58_mame_kasagi": {
-  "family": "tiles",
-  "head": "slide_l",
-  "foot": "fade_in",
-  "big": "curtain",
-  "small": "pop",
-  "order": "big_first",
-  "speed": 1.0,
-  "extra": 2.5
- },
- "59_mame_tani_bankin": {
-  "family": "diag",
-  "head": "down",
-  "foot": "slide_r",
-  "big": "wipe_r",
-  "small": "wipe_flat",
-  "order": "top",
-  "speed": 1.0,
-  "extra": 0.5
- },
- "60_mame_namiita_sozai": {
-  "family": "blocks",
-  "head": "down",
-  "foot": "slide_l",
-  "big": "slide_l",
-  "small": "fade",
-  "order": "big_first",
-  "speed": 1.25,
-  "extra": 0.5
- },
- "61_mame_amamori_oukyu": {
   "family": "scan_zoom",
   "head": "fade",
   "foot": "slide_r",
-  "big": "blinds",
+  "big": "wipe",
   "small": "slide_r",
-  "order": "small_first",
-  "speed": 0.8,
-  "extra": 0
+  "order": "big_first",
+  "speed": 1.25,
+  "extra": 1.0,
+  "end": "still"
  },
- "62_mame_galva": {
+ "58_mame_kasagi": {
+  "family": "focus_pull",
+  "head": "slide_l",
+  "foot": "fade_in",
+  "big": "curtain",
+  "small": "slide_l",
+  "order": "big_first",
+  "speed": 1.25,
+  "extra": 2.5,
+  "end": "zoom"
+ },
+ "59_mame_tani_bankin": {
+  "family": "spotlight",
+  "head": "slide_l",
+  "foot": "slide_l",
+  "big": "blinds",
+  "small": "down",
+  "order": "small_first",
+  "speed": 1.0,
+  "extra": 0.5,
+  "end": "still"
+ },
+ "60_mame_namiita_sozai": {
   "family": "photo_first",
+  "head": "down",
+  "foot": "slide_r",
+  "big": "slide_l",
+  "small": "pop",
+  "order": "top",
+  "speed": 0.8,
+  "extra": 0.5,
+  "end": "zoom"
+ },
+ "61_mame_amamori_oukyu": {
+  "family": "flip",
   "head": "fade",
   "foot": "slide_r",
-  "big": "wipe",
+  "big": "zoom",
   "small": "wipe_flat",
-  "order": "top",
+  "order": "small_first",
+  "speed": 0.8,
+  "extra": 2.5,
+  "end": "still"
+ },
+ "62_mame_galva": {
+  "family": "focus_items",
+  "head": "fade",
+  "foot": "fade_in",
+  "big": "wipe",
+  "small": "slide_r",
+  "order": "big_first",
   "speed": 1.25,
-  "extra": 0
+  "extra": 1.0,
+  "end": "shine"
  },
  "63_chuui_saitama_shobun": {
   "family": "photo_first",
@@ -1290,54 +1342,59 @@
   "extra": 3.0
  },
  "70_company_shashin_soudan": {
-  "family": "scan_zoom",
-  "head": "fade",
+  "family": "push",
+  "head": "down",
   "foot": "slide_r",
-  "big": "zoom",
+  "big": "wipe",
   "small": "slide_l",
-  "order": "top",
+  "order": "small_first",
   "speed": 1.0,
-  "extra": 2.0
+  "extra": 2.0,
+  "end": "still"
  },
  "71_company_hajimete": {
-  "family": "zigzag",
-  "head": "down",
-  "foot": "fade_in",
-  "big": "zoom",
-  "small": "slide_l",
-  "order": "top",
-  "speed": 1.0,
-  "extra": 0.5
- },
- "72_season_aki_tenken": {
-  "family": "zigzag",
+  "family": "marker",
   "head": "down",
   "foot": "slide_l",
-  "big": "slide_l",
-  "small": "slide_l",
+  "big": "curtain",
+  "small": "slide_r",
   "order": "top",
-  "speed": 0.8,
-  "extra": 2.0
+  "speed": 1.0,
+  "extra": 0.5,
+  "end": "still"
+ },
+ "72_season_aki_tenken": {
+  "family": "push",
+  "head": "slide_l",
+  "foot": "slide_l",
+  "big": "blinds",
+  "small": "fade",
+  "order": "top",
+  "speed": 1.0,
+  "extra": 2.0,
+  "end": "still"
  },
  "73_season_veranda_haisui": {
-  "family": "focus_items",
-  "head": "slide_l",
+  "family": "diag",
+  "head": "down",
   "foot": "slide_r",
-  "big": "zoom",
-  "small": "pop",
+  "big": "slide_l",
+  "small": "slide_l",
   "order": "small_first",
-  "speed": 1.25,
-  "extra": 0.5
+  "speed": 0.8,
+  "extra": 1.5,
+  "end": "zoom"
  },
  "74_season_osouji_mado": {
   "family": "blocks",
   "head": "slide_l",
-  "foot": "fade_in",
+  "foot": "slide_l",
   "big": "wipe_r",
-  "small": "fade",
+  "small": "down",
   "order": "big_first",
-  "speed": 1.0,
-  "extra": 2.0
+  "speed": 0.8,
+  "extra": 2.0,
+  "end": "still"
  },
  "75_komari_hafu": {
   "family": "blocks",
@@ -1370,74 +1427,81 @@
   "extra": 0.5
  },
  "78_mame_yane_sanso": {
-  "family": "scan_zoom",
+  "family": "zigzag",
   "head": "fade",
-  "foot": "slide_r",
-  "big": "blinds",
+  "foot": "fade_in",
+  "big": "curtain",
   "small": "wipe_flat",
   "order": "top",
-  "speed": 0.8,
-  "extra": 1.5
+  "speed": 1.25,
+  "extra": 1.5,
+  "end": "zoom"
  },
  "79_mame_coking_toha": {
-  "family": "tiles",
+  "family": "shutter",
   "head": "fade",
   "foot": "slide_l",
-  "big": "slide_l",
+  "big": "blinds",
   "small": "pop",
   "order": "small_first",
-  "speed": 1.25,
-  "extra": 0
+  "speed": 1.0,
+  "extra": 2.0,
+  "end": "still"
  },
  "80_mame_tatehira_toha": {
-  "family": "zigzag",
-  "head": "slide_l",
-  "foot": "fade_in",
+  "family": "spotlight",
+  "head": "down",
+  "foot": "slide_r",
   "big": "zoom",
-  "small": "fade",
+  "small": "slide_l",
   "order": "big_first",
-  "speed": 1.0,
-  "extra": 0.5
+  "speed": 0.8,
+  "extra": 0.5,
+  "end": "shine"
  },
  "81_mame_jishin_ato": {
-  "family": "blocks",
-  "head": "fade",
-  "foot": "slide_r",
-  "big": "blinds",
+  "family": "photo_first",
+  "head": "slide_l",
+  "foot": "fade_in",
+  "big": "slide_l",
   "small": "down",
-  "order": "top",
+  "order": "big_first",
   "speed": 0.8,
-  "extra": 2.0
+  "extra": 2.0,
+  "end": "still"
  },
  "82_mame_kawara_zure": {
-  "family": "diag",
+  "family": "marker",
   "head": "down",
   "foot": "slide_l",
   "big": "wipe",
   "small": "slide_r",
-  "order": "small_first",
+  "order": "top",
   "speed": 1.25,
-  "extra": 1.5
+  "extra": 1.0,
+  "end": "zoom"
  },
  "83_mame_amadoi_kanagu": {
-  "family": "scan_zoom",
-  "head": "down",
-  "foot": "slide_l",
-  "big": "slide_l",
-  "small": "slide_l",
-  "order": "small_first",
-  "speed": 0.8,
-  "extra": 2.5
- },
- "84_mame_bubun_shuuri": {
-  "family": "iris",
+  "family": "door",
   "head": "fade",
-  "foot": "slide_r",
+  "foot": "slide_l",
   "big": "blinds",
   "small": "fade",
-  "order": "top",
+  "order": "small_first",
   "speed": 1.0,
-  "extra": 2.0
+  "extra": 1.5,
+  "end": "still"
+ },
+ "84_mame_bubun_shuuri": {
+  "family": "flip",
+  "head": "fade",
+  "foot": "slide_r",
+  "big": "curtain",
+  "small": "pop",
+  "order": "small_first",
+  "speed": 1.0,
+  "extra": 1.5,
+  "end": "zoom"
  },
  "85_chuui_kaiketsu_navi": {
   "family": "blocks",
@@ -1490,74 +1554,81 @@
   "extra": 0.5
  },
  "90_company_naoshikata": {
-  "family": "zigzag",
+  "family": "spotlight",
+  "head": "slide_l",
+  "foot": "slide_r",
+  "big": "wipe_r",
+  "small": "wipe_flat",
+  "order": "big_first",
+  "speed": 1.25,
+  "extra": 3.0,
+  "end": "still"
+ },
+ "91_company_mienai_bubun": {
+  "family": "split",
+  "head": "fade",
+  "foot": "fade_in",
+  "big": "slide_l",
+  "small": "fade",
+  "order": "big_first",
+  "speed": 1.0,
+  "extra": 1.0,
+  "end": "zoom"
+ },
+ "92_faq_isogi_amamori": {
+  "family": "colorwipe",
+  "head": "down",
+  "foot": "slide_l",
+  "big": "curtain",
+  "small": "pop",
+  "order": "top",
+  "speed": 0.8,
+  "extra": 0,
+  "end": "still"
+ },
+ "93_company_soudan_houhou": {
+  "family": "blocks",
   "head": "fade",
   "foot": "fade_in",
   "big": "zoom",
-  "small": "slide_l",
-  "order": "big_first",
+  "small": "slide_r",
+  "order": "small_first",
   "speed": 0.8,
-  "extra": 3.0
- },
- "91_company_mienai_bubun": {
-  "family": "tiles",
-  "head": "fade",
-  "foot": "slide_r",
-  "big": "slide_l",
-  "small": "pop",
-  "order": "small_first",
-  "speed": 1.0,
-  "extra": 1.0
- },
- "92_faq_isogi_amamori": {
-  "family": "diag",
-  "head": "slide_l",
-  "foot": "slide_l",
-  "big": "wipe",
-  "small": "down",
-  "order": "small_first",
-  "speed": 1.25,
-  "extra": 0.5
- },
- "93_company_soudan_houhou": {
-  "family": "photo_first",
-  "head": "fade",
-  "foot": "fade_in",
-  "big": "blinds",
-  "small": "wipe_flat",
-  "order": "big_first",
-  "speed": 1.0,
-  "extra": 0.5
+  "extra": 0.5,
+  "end": "shine"
  },
  "94_season_nennai_shuuri": {
-  "family": "blocks",
+  "family": "scan_zoom",
+  "head": "slide_l",
+  "foot": "fade_in",
+  "big": "wipe_r",
+  "small": "wipe_flat",
+  "order": "big_first",
+  "speed": 0.8,
+  "extra": 3.0,
+  "end": "shine"
+ },
+ "95_season_fuyu_kaze_oto": {
+  "family": "focus_pull",
   "head": "down",
   "foot": "slide_r",
   "big": "wipe",
-  "small": "wipe_flat",
-  "order": "small_first",
-  "speed": 1.25,
-  "extra": 2.5
- },
- "95_season_fuyu_kaze_oto": {
-  "family": "diag",
-  "head": "slide_l",
-  "foot": "slide_l",
-  "big": "zoom",
   "small": "down",
   "order": "top",
-  "speed": 0.8,
-  "extra": 2.5
+  "speed": 1.25,
+  "extra": 2.0,
+  "end": "still"
  },
  "96_season_fuyu_terasu": {
-  "family": "focus_items",
+  "family": "iris",
   "head": "slide_l",
-  "foot": "fade_in",
+  "foot": "slide_l",
   "big": "slide_l",
-  "small": "pop",
-  "order": "big_first",
-  "speed": 1.25,
-  "extra": 2.0
+  "small": "slide_r",
+  "order": "small_first",
+  "speed": 1.0,
+  "extra": 2.5,
+  "end": "shine"
  },
  "97_komari_slate_ware": {
   "family": "scan_zoom",
@@ -1580,13 +1651,14 @@
   "extra": 0
  },
  "99_mame_ketsuro_amamori": {
-  "family": "scan_zoom",
+  "family": "diag",
   "head": "fade",
   "foot": "fade_in",
-  "big": "wipe_r",
+  "big": "zoom",
   "small": "fade",
   "order": "big_first",
-  "speed": 1.0,
-  "extra": 0.5
+  "speed": 0.8,
+  "extra": 0.5,
+  "end": "still"
  }
 }

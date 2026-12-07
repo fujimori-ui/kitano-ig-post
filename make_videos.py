@@ -29,7 +29,7 @@
 import json, random, subprocess, sys, zlib
 from pathlib import Path
 import numpy as np
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFilter
 from make_music import add_music
 
 HERE = Path(__file__).parent
@@ -41,6 +41,8 @@ OY = (VH - H) // 2           # 画像を置く縦位置
 FPS = 30
 BLUE = (3, 110, 184)
 WHITE = (255, 255, 255)
+YELLOW = (255, 224, 51)
+NAVY = (8, 28, 58)
 HEAD, FOOT = 146, 1230       # make_posts.py の base() のヘッダー下端・フッター上端
 
 
@@ -93,9 +95,22 @@ PATTERN_OVERRIDE = {
 
 # 2026-11-10 ユーザー「投稿ごとにアニメーションをかえる」→ 系統を4つ追加(iris 丸く開く / diag 斜めに開く /
 # tiles タイル状に現れる / zigzag 左右から交互に入る)。直前3本と同じ系統は使わない
-FAMILIES = ["blocks", "photo_first", "focus_items", "scan_zoom", "iris", "diag", "tiles", "zigzag"]
+# 2026-12-08 ユーザー「投稿のアニメーションが一辺倒なので毎回変化をつけたい」→ 型そのものが違う系統を10個追加
+# (door 青い扉が左右に開く / flip 青い板がくるっと裏返る / colorwipe 黄と青の帯が斜めに横切る / zoom_out 寄った所から引く /
+#  shutter 横じまが順に開く / focus_pull ぼかしからピントが合う / split 左右半分ずつ入って合わさる /
+#  spotlight 暗い中を丸い光が動いて全体が明るくなる / marker 黄色いペンで1行ずつ引くように出る / push 青い板を押し出して入る)
+# 直前8本と同じ系統は使わない。終わり方(end)も 止まる / ゆっくり寄る / 光が横切る を毎回変える
+FAMILIES = ["blocks", "photo_first", "focus_items", "scan_zoom", "iris", "diag", "tiles", "zigzag",
+            "door", "flip", "colorwipe", "zoom_out", "shutter", "focus_pull", "split", "spotlight", "marker", "push"]
 FAMILY_NAMES = {"blocks": "順番に出る", "photo_first": "写真から始まる", "focus_items": "1行ずつ拡大", "scan_zoom": "青い線が走る",
-                "iris": "丸く開く", "diag": "斜めに開く", "tiles": "タイル状に現れる", "zigzag": "左右から交互に入る"}
+                "iris": "丸く開く", "diag": "斜めに開く", "tiles": "タイル状に現れる", "zigzag": "左右から交互に入る",
+                "door": "青い扉が開く", "flip": "くるっと裏返る", "colorwipe": "色の帯が横切る", "zoom_out": "寄りから引く",
+                "shutter": "横じまが開く", "focus_pull": "ピントが合う", "split": "左右から合わさる",
+                "spotlight": "丸い光が動く", "marker": "ペンで引くように出る", "push": "押し出して入る"}
+BODY_FX = ("iris", "diag", "tiles", "door", "flip", "colorwipe", "shutter", "split", "spotlight", "push")  # 中身ぜんたいを一度に見せる系統
+CAMERA_FX = ("zoom_out", "focus_pull")   # 完成した画面をカメラの動きで見せる系統
+FAMILY_GAP = 8                      # 直前の何本と系統が被らないようにするか
+ENDS = ["still", "zoom", "shine"]   # 終わり方: 止まる / ゆっくり寄る / 光が横切る
 ANIM_LOG = HERE / "anim_log.json"   # どの投稿にどの動きを使ったかの記録(作り直しても同じ動きになる)
 RECENT = 3                          # 直前の何本と被らないようにするか
 
@@ -130,9 +145,10 @@ def choose_pattern(slug, log=None, order=None):
         return no_up(log[slug])
     order = order or post_order()
     i = order.index(slug) if slug in order else len(order)
-    prev = [log[k] for k in order[:i] if k in log][-RECENT:]
+    before = [log[k] for k in order[:i] if k in log]
+    prev = before[-RECENT:]
     r = random.Random(zlib.crc32(slug.encode()) ^ 0x5eed)
-    fams = [f for f in FAMILIES if f not in [p.get("family", "blocks") for p in prev[-3:]]]
+    fams = [f for f in FAMILIES if f not in [p.get("family", "blocks") for p in before[-FAMILY_GAP:]]]
     if not has_photo(slug):
         fams = [f for f in fams if f != "photo_first"] or ["blocks"]
     used = {}
@@ -145,7 +161,8 @@ def choose_pattern(slug, log=None, order=None):
 
     pat = dict(family=pick("family", fams), head=pick("head", HEAD_STYLES), foot=pick("foot", FOOT_STYLES),
                big=pick("big", BIG_STYLES), small=pick("small", SMALL_STYLES), order=pick("order", ORDERS),
-               speed=pick("speed", [0.8, 1.0, 1.25]), extra=r.choice([0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0]))
+               speed=pick("speed", [0.8, 1.0, 1.25]), extra=r.choice([0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0]),
+               end=r.choice([e for e in ENDS if e != (prev[-1].get("end", "still") if prev else None)]))
     log[slug] = pat
     save_log(log)
     return dict(pat)
@@ -204,6 +221,11 @@ def draw(fr, kind, im, y0, p, now, s, d):
     elif kind == "wipe_flat":
         cut = max(1, int(pw * p))
         fr.paste(im.crop((0, 0, cut, ph)), (0, y))
+    elif kind == "marker":   # 黄色いペンで左から右へ引くように現れる
+        cut = max(1, int(pw * p))
+        fr.paste(im.crop((0, 0, cut, ph)), (0, y))
+        if p < 1 and 40 < cut < W - 54:
+            fr.paste(Image.new("RGB", (14, ph), YELLOW), (cut, y))
     elif kind in ("up_in", "fade_in"):
         tall = Image.new("RGB", (VW, VH - y), BLUE)
         tall.paste(im, (0, 0))
@@ -256,7 +278,8 @@ def make(slug, log=None, order=None):
     scan = None     # scan_zoom: (開始秒, 長さ)
     focus = []      # focus_items: (開始秒, 長さ, 範囲) 1行ずつ拡大して読ませる
     hero = None     # photo_first: (大きく見せる秒, 元の位置へ戻る秒, 写真の範囲)
-    reveal = None   # iris/diag/tiles: (開始秒, 長さ, 種類) 中身ぜんたいを形で開く
+    reveal = None   # BODY_FX: (開始秒, 長さ, 種類) 中身ぜんたいを形で開く
+    camera = None   # CAMERA_FX: (開始秒, 長さ, 種類) 完成した画面を引き・ピント合わせで見せる
     if fam == "photo_first":
         hero = (1.3 * sp, 0.7 * sp, photo)
         plan = [(0.9 * sp, 0.6 * sp, pat["head"], (0, HEAD)), (1.1 * sp, 0.6 * sp, pat["foot"], (FOOT, H))]
@@ -278,9 +301,18 @@ def make(slug, log=None, order=None):
                 focus.append((t, 0.75 * sp, (b0, b1)))
                 t += 0.6 * sp
         t = max(t - 2.0, 0.5)
-    elif fam in ("iris", "diag", "tiles"):
-        reveal = (0.6, 2.2 * sp, fam)
-        t = 0.6 + 2.2 * sp - 1.0
+    elif fam in BODY_FX:
+        d = {"spotlight": 3.4, "flip": 1.8, "split": 1.5, "push": 1.6, "door": 1.8}.get(fam, 2.2) * sp
+        reveal = (0.6, d, fam)
+        t = 0.6 + d - 1.0
+    elif fam in CAMERA_FX:
+        plan, foot_end = [], 0.0
+        camera = (0.0, 2.8 * sp, fam)
+        t = 2.8 * sp - 1.0
+    elif fam == "marker":
+        for b0, b1 in blocks:
+            plan.append((t, 0.7 * sp, "marker", (b0, b1)))
+            t += 0.45 * sp
     elif fam == "zigzag":
         for k, (b0, b1) in enumerate(blocks):
             plan.append((t, 0.6 * sp, "fly_l" if k % 2 == 0 else "fly_r", (b0, b1)))
@@ -298,7 +330,11 @@ def make(slug, log=None, order=None):
     nframes = int(total * FPS)
     done = max([s + d for s, d, _, _ in plan] + [s + d for s, d, _ in focus]
                + ([hero[0] + hero[1]] if hero else []) + ([sum(scan)] if scan else [])
-               + ([reveal[0] + reveal[1]] if reveal else [])) + 0.3
+               + ([reveal[0] + reveal[1]] if reveal else []) + ([sum(camera[:2])] if camera else [0.0])) + 0.3
+    if camera:
+        done = 0.0
+    settled = (sum(camera[:2]) if camera else done) + 0.3   # 動きが全部終わる時刻(終わり方の演出はこのあと)
+    end = pat.get("end", "still") if fam != "scan_zoom" else "still"
 
     out = POSTS / f"{slug}.mp4"
     cmd = ["ffmpeg", "-y", "-loglevel", "error",
@@ -334,6 +370,12 @@ def make(slug, log=None, order=None):
             draw_reveal(fr, card, reveal, now)
         if scan:
             fr = draw_scan(fr, card, scan, now, total)
+        if camera:
+            fr = draw_camera(fr, camera, now)
+        if end == "shine":
+            draw_shine(fr, now - settled - 0.4)
+        elif end == "zoom" and now > settled:
+            fr = zoom_frame(fr, 1 + 0.035 * ease((now - settled) / max(0.1, total - settled)))
         ff.stdin.write(fr.tobytes())
     ff.stdin.close()
     if ff.wait() != 0:
@@ -390,18 +432,22 @@ def draw_scan(fr, card, scan, now, total):
     t0 = s0 + d + 0.3
     if now <= t0:
         return fr
-    z = 1 + 0.035 * ease((now - t0) / max(0.1, total - t0))
-    cw, ch = VW / z, VH / z
-    box = (int((VW - cw) / 2), int((VH - ch) / 2), int((VW + cw) / 2), int((VH + ch) / 2))
-    return fr.crop(box).resize((VW, VH), Image.BILINEAR)
+    return zoom_frame(fr, 1 + 0.035 * ease((now - t0) / max(0.1, total - t0)))
 
 
 def draw_reveal(fr, card, reveal, now):
     """iris: まん中から丸く開く / diag: 左上から斜めに開く(境目に青い線) / tiles: タイルが左上から順にポンポン現れる"""
     s0, d, kind = reveal
-    if now <= s0 or now >= s0 + d:
+    if now >= s0 + d:   # 開ききったら中身そのもの(このあと全体を貼るまでの数コマが白く抜けないように)
+        fr.paste(card.crop((0, HEAD, W, FOOT)), (0, OY + HEAD))
+        return
+    if kind in ("door", "flip", "push", "spotlight") and now <= s0:
+        now = s0 + 1e-6   # 始まる前から青い板(暗い画面)を見せておく
+    if now <= s0:
         return
     lin = (now - s0) / d
+    if kind not in ("iris", "diag", "tiles"):
+        return draw_body_fx(fr, card.crop((0, HEAD, W, FOOT)), kind, lin)
     p = ease(lin)
     bw, bh = W, FOOT - HEAD
     mask = Image.new("L", (bw, bh), 0)
@@ -428,6 +474,113 @@ def draw_reveal(fr, card, reveal, now):
         body = fr.crop((0, OY + HEAD, W, OY + FOOT))
         ImageDraw.Draw(body).line(edge, fill=BLUE, width=6)
         fr.paste(body, (0, OY + HEAD))
+
+
+def draw_body_fx(fr, body, kind, lin):
+    """2026-12-08 追加の系統。body=中身(ヘッダーとフッターの間)、lin=進み具合 0〜1"""
+    bw, bh = body.size
+    p = ease(lin)
+    out = Image.new("RGB", (bw, bh), WHITE)
+    od = ImageDraw.Draw(out)
+    if kind == "door":      # 青い扉が左右に開く(合わせ目に黄色い線)
+        out.paste(body, (0, 0))
+        q = ease(max(0.0, (lin - 0.15) / 0.85)); off = int(q * (bw // 2 + 10))
+        if off < bw // 2:
+            od.rectangle([0, 0, bw // 2 - off, bh], fill=BLUE)
+            od.rectangle([bw // 2 + off, 0, bw, bh], fill=BLUE)
+            od.rectangle([bw // 2 - off - 8, 0, bw // 2 - off, bh], fill=YELLOW)
+            od.rectangle([bw // 2 + off, 0, bw // 2 + off + 8, bh], fill=YELLOW)
+    elif kind == "flip":    # 青い板が細くなって消え、裏から中身が広がって出る
+        if lin < 0.4:
+            w = int(bw * (1 - ease(lin / 0.4) * 0.98))
+            od.rectangle([(bw - w) // 2, 0, (bw + w) // 2, bh], fill=BLUE)
+        else:
+            w = max(2, int(bw * ease((lin - 0.4) / 0.6)))
+            out.paste(body.resize((w, bh), Image.BILINEAR), ((bw - w) // 2, 0))
+    elif kind == "push":    # 左から中身が入り、青い板を右へ押し出す
+        off = int(p * bw)
+        out.paste(BLUE, (off, 0, bw, bh))
+        if off > 0:
+            out.paste(body.crop((bw - off, 0, bw, bh)), (0, 0))
+        od.rectangle([off, 0, off + 10, bh], fill=YELLOW)
+    elif kind == "colorwipe":   # 黄と青の帯が斜めに横切り、通ったあとに中身が出る
+        band, skew = 200, int(bh * 0.28)
+        L = p * (bw + 2 * band + skew)
+        mask = Image.new("L", (bw, bh), 0)
+        ImageDraw.Draw(mask).polygon([(-10, 0), (L - 2 * band, 0), (L - 2 * band - skew, bh), (-10, bh)], fill=255)
+        out.paste(body, (0, 0), mask)
+        od.polygon([(L - 2 * band, 0), (L - band, 0), (L - band - skew, bh), (L - 2 * band - skew, bh)], fill=BLUE)
+        od.polygon([(L - band, 0), (L, 0), (L - skew, bh), (L - band - skew, bh)], fill=YELLOW)
+    elif kind == "shutter":     # 横じま9本が上から順に開く
+        n = 9; sh = bh / n
+        mask = Image.new("L", (bw, bh), 0); md = ImageDraw.Draw(mask)
+        for k in range(n):
+            q = ease(min(max((lin - k / n * 0.6) / 0.4, 0.0), 1.0))
+            if q > 0:
+                md.rectangle([0, k * sh, bw, k * sh + sh * q + 1], fill=255)
+        out.paste(body, (0, 0), mask)
+    elif kind == "split":       # 左半分は左から、右半分は右から入って、まん中で合わさる
+        off = int((1 - p) * (bw // 2))
+        if off < bw // 2:
+            out.paste(body.crop((off, 0, bw // 2, bh)), (0, 0))
+            out.paste(body.crop((bw // 2, 0, bw - off, bh)), (bw // 2 + off, 0))
+        if p < 1:
+            od.rectangle([bw // 2 - off - 3, 0, bw // 2 - off + 3, bh], fill=BLUE)
+            od.rectangle([bw // 2 + off - 3, 0, bw // 2 + off + 3, bh], fill=BLUE)
+    elif kind == "spotlight":   # 暗くした中身の上を丸い光が動き、最後に光が広がって全体が明るくなる
+        out = Image.blend(body, Image.new("RGB", (bw, bh), NAVY), 0.8)
+        pts = [(0.27, 0.16), (0.74, 0.34), (0.30, 0.58), (0.5, 0.5)]
+        u = min(lin / 0.72, 1.0) * (len(pts) - 1)
+        k = min(int(u), len(pts) - 2)
+        f = (u - k) * (u - k) * (3 - 2 * (u - k))
+        cx = (pts[k][0] + (pts[k + 1][0] - pts[k][0]) * f) * bw
+        cy = (pts[k][1] + (pts[k + 1][1] - pts[k][1]) * f) * bh
+        grow = max(0.0, (lin - 0.72) / 0.28)
+        r = 250 + (grow ** 2) * (bw ** 2 + bh ** 2) ** 0.5 * 0.62
+        m = Image.new("L", (bw // 4, bh // 4), 0)
+        ImageDraw.Draw(m).ellipse([(cx - r) / 4, (cy - r) / 4, (cx + r) / 4, (cy + r) / 4], fill=255)
+        m = m.filter(ImageFilter.GaussianBlur(7)).resize((bw, bh), Image.BILINEAR)
+        out.paste(body, (0, 0), m)
+    fr.paste(out, (0, OY + HEAD))
+
+
+def zoom_frame(fr, z, cy=None):
+    """画面のまん中(cy を渡せばその高さ)へ z 倍に寄ったコマを返す"""
+    if z <= 1.0005:
+        return fr
+    cw, ch = VW / z, VH / z
+    cy = VH / 2 if cy is None else min(max(cy, ch / 2), VH - ch / 2)
+    box = (int((VW - cw) / 2), int(cy - ch / 2), int((VW + cw) / 2), int(cy + ch / 2))
+    return fr.crop(box).resize((VW, VH), Image.BILINEAR)
+
+
+def draw_camera(fr, camera, now):
+    """zoom_out: 画面のまん中に大きく寄った所から、ゆっくり引いて全体を見せる
+    focus_pull: ぼやけた画面から、少し引きながらピントが合う"""
+    s0, d, kind = camera
+    if now >= s0 + d:
+        return fr
+    p = ease((now - s0) / d)
+    if kind == "zoom_out":
+        out = zoom_frame(fr, 1.7 - 0.7 * p)
+    else:
+        out = zoom_frame(fr, 1.12 - 0.12 * p)
+        rad = 26 * (1 - p)
+        if rad > 0.4:
+            out = out.resize((VW // 4, VH // 4), Image.BILINEAR).filter(ImageFilter.GaussianBlur(rad / 4)) \
+                     .resize((VW, VH), Image.BILINEAR)
+    return blend(out, min(1.0, (now - s0) / 0.4))
+
+
+def draw_shine(fr, t, dur=0.9):
+    """終わり方「光が横切る」: 出そろった画像の上を、斜めの白い光が左から右へ1回通る"""
+    if not 0 < t < dur:
+        return
+    x = -360 + (W + 720) * (t / dur)
+    m = Image.new("L", (W // 4, H // 4), 0)
+    ImageDraw.Draw(m).polygon([((x - 70) / 4, 0), ((x + 70) / 4, 0), ((x - 190) / 4, H / 4), ((x - 330) / 4, H / 4)], fill=120)
+    m = m.filter(ImageFilter.GaussianBlur(6)).resize((W, H), Image.BILINEAR)
+    fr.paste(WHITE, (0, OY), m)
 
 
 def save_cover(slug, frame=None):
