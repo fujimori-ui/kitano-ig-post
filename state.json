@@ -1579,6 +1579,21 @@
    },
    "wp": "https://www.kashiba-yanereform.com/news/ig-142-miryoku-saihatsu-amamori/",
    "wp_id": 478
+  },
+  "71_company_hajimete": {
+   "date": "2026-12-11 07:12",
+   "media_id": "18088583978555574",
+   "url": "https://www.instagram.com/reel/DgyMr9MOUgL/",
+   "category": "company",
+   "slot": "morning",
+   "gbp_post": {
+    "name": "accounts/117464630818381172478/locations/1380594875886825358/localPosts/1333232378314226662",
+    "state": "PROCESSING",
+    "url": "https://local.google.com/place?id=6100690049524066194&use=posts&lpsid=CAIQACoeChxtc3BfaDpveVhvanViV2VveVRUcm4tdGFNb0JB",
+    "date": "2026-12-11 07:12"
+   },
+   "wp": "https://www.kashiba-yanereform.com/news/ig-71-company-hajimete/",
+   "wp_id": 480
   }
  },
  "replaced": {
