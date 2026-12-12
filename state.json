@@ -1624,6 +1624,21 @@
    },
    "wp": "https://www.kashiba-yanereform.com/news/ig-145-miryoku-yosan-soudan/",
    "wp_id": 484
+  },
+  "90_company_naoshikata": {
+   "date": "2026-12-12 20:05",
+   "media_id": "18111248102202464",
+   "url": "https://www.instagram.com/reel/Dg2J3EhTG0N/",
+   "category": "company",
+   "slot": "evening",
+   "gbp_post": {
+    "name": "accounts/117464630818381172478/locations/1380594875886825358/localPosts/1997227988389333732",
+    "state": "PROCESSING",
+    "url": "https://local.google.com/place?id=6100690049524066194&use=posts&lpsid=CAIQACoeChxtc3BfaDpFY014SnFXT2JYR3M3bmZNNzhLTmln",
+    "date": "2026-12-12 20:05"
+   },
+   "wp": "https://www.kashiba-yanereform.com/news/ig-90-company-naoshikata/",
+   "wp_id": 486
   }
  },
  "replaced": {
