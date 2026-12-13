@@ -316,6 +316,61 @@
   "item": "bar",
   "badge": "square_blue"
  },
+ "201_miryoku_koke_mikiwame": {
+  "shape": "frame",
+  "badge": "circle_yellow"
+ },
+ "202_mame_tenmado_amamori": {
+  "item": "tab",
+  "badge": "circle_blue"
+ },
+ "203_season_fuyu_kitagawa": {
+  "shape": "frame",
+  "item": "card",
+  "badge": "square_blue"
+ },
+ "204_miryoku_hyakunen_saki": {
+  "shape": "rect",
+  "item": "outline",
+  "badge": "circle_yellow"
+ },
+ "205_mame_amadoi_sozai": {
+  "shape": "arch"
+ },
+ "206_komari_kusa_haeteru": {
+  "shape": "leaf"
+ },
+ "207_faq_kouji_mae_junbi": {
+  "shape": "rect",
+  "badge": "circle_blue"
+ },
+ "208_mame_antenna_mawari": {
+  "shape": "tilt"
+ },
+ "209_miryoku_soudan_shiyasui": {
+  "item": "card",
+  "badge": "square_blue"
+ },
+ "210_mame_noki_no_de": {
+  "item": "bar",
+  "badge": "circle_blue"
+ },
+ "211_season_kibishii_samusa": {
+  "shape": "rect"
+ },
+ "212_miryoku_komatta_toki": {
+  "shape": "round"
+ },
+ "213_mame_tori_no_su": {
+  "item": "tab",
+  "badge": "square_blue",
+  "shape": "round"
+ },
+ "214_faq_yane_hirosa": {
+  "shape": "arch",
+  "item": "outline",
+  "badge": "circle_yellow"
+ },
  "31_season_jikka": {
   "shape": "leaf",
   "item": "outline",
