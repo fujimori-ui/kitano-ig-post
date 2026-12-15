@@ -1729,6 +1729,21 @@
    },
    "wp": "https://www.kashiba-yanereform.com/news/ig-151-miryoku-hosho-futatsu/",
    "wp_id": 500
+  },
+  "214_faq_yane_hirosa": {
+   "date": "2026-12-16 07:11",
+   "media_id": "18000069780025693",
+   "url": "https://www.instagram.com/reel/Dg_Ei6TPku0/",
+   "category": "company",
+   "slot": "morning",
+   "gbp_post": {
+    "name": "accounts/117464630818381172478/locations/1380594875886825358/localPosts/4130724899543356430",
+    "state": "PROCESSING",
+    "url": "https://local.google.com/place?id=6100690049524066194&use=posts&lpsid=CAIQACoeChxtc3BfaDpPMDlWTi1FMFVORlJiZGVITksxZUpR",
+    "date": "2026-12-16 07:11"
+   },
+   "wp": "https://www.kashiba-yanereform.com/news/ig-214-faq-yane-hirosa/",
+   "wp_id": 504
   }
  },
  "replaced": {
