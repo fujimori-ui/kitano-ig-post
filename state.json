@@ -1774,6 +1774,21 @@
    },
    "wp": "https://www.kashiba-yanereform.com/news/ig-153-miryoku-ikaseru-mono/",
    "wp_id": 508
+  },
+  "91_company_mienai_bubun": {
+   "date": "2026-12-17 20:05",
+   "media_id": "18093558113285957",
+   "url": "https://www.instagram.com/reel/DhDB2nuzQtO/",
+   "category": "company",
+   "slot": "evening",
+   "gbp_post": {
+    "name": "accounts/117464630818381172478/locations/1380594875886825358/localPosts/1149973824833759151",
+    "state": "PROCESSING",
+    "url": "https://local.google.com/place?id=6100690049524066194&use=posts&lpsid=CAIQACoeChxtc3BfaDpmdW5qS1IwS09IMGROSTZkUmZqWDV3",
+    "date": "2026-12-17 20:05"
+   },
+   "wp": "https://www.kashiba-yanereform.com/news/ig-91-company-mienai-bubun/",
+   "wp_id": 510
   }
  },
  "replaced": {
