@@ -1864,6 +1864,21 @@
    },
    "wp": "https://www.kashiba-yanereform.com/news/ig-159-miryoku-kakaritsuke/",
    "wp_id": 522
+  },
+  "93_company_soudan_houhou": {
+   "date": "2026-12-20 20:05",
+   "media_id": "18014564999777952",
+   "url": "https://www.instagram.com/reel/DhKwTcZK9-y/",
+   "category": "company",
+   "slot": "evening",
+   "gbp_post": {
+    "name": "accounts/117464630818381172478/locations/1380594875886825358/localPosts/4327451059865729396",
+    "state": "PROCESSING",
+    "url": "https://local.google.com/place?id=6100690049524066194&use=posts&lpsid=CAIQACoeChxtc3BfaDp4cVdOMERGOTE5MHh6N3dCWDBqTHVB",
+    "date": "2026-12-20 20:05"
+   },
+   "wp": "https://www.kashiba-yanereform.com/news/ig-93-company-soudan-houhou/",
+   "wp_id": 524
   }
  },
  "replaced": {
