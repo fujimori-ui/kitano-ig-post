@@ -371,6 +371,55 @@
   "item": "outline",
   "badge": "circle_yellow"
  },
+ "215_company_sekou_matome": {
+  "shape": "leaf"
+ },
+ "216_mame_hanakakushi": {
+  "shape": "slant"
+ },
+ "217_miryoku_jidai_no_yane": {
+  "shape": "leaf",
+  "item": "outline",
+  "badge": "circle_yellow"
+ },
+ "218_season_haru_ichiban": {
+  "item": "card",
+  "badge": "circle_blue"
+ },
+ "219_mame_yukidome": {
+  "shape": "frame",
+  "item": "bar",
+  "badge": "square_blue"
+ },
+ "221_miryoku_genba_kufuu": {
+  "shape": "rect"
+ },
+ "222_mame_enkiri": {
+  "shape": "rect",
+  "item": "tab",
+  "badge": "circle_blue"
+ },
+ "224_mame_kawara_wareru_wake": {
+  "item": "card",
+  "badge": "square_blue",
+  "shape": "round"
+ },
+ "225_miryoku_moreru_mae": {
+  "badge": "circle_yellow"
+ },
+ "226_mame_yane_iro": {
+  "shape": "arch",
+  "item": "bar",
+  "badge": "circle_blue"
+ },
+ "227_season_fuyu_hareta_hi": {
+  "badge": "square_blue"
+ },
+ "228_mame_yokonaguri_ame": {
+  "shape": "rect",
+  "item": "tab",
+  "badge": "circle_blue"
+ },
  "31_season_jikka": {
   "shape": "leaf",
   "item": "outline",
