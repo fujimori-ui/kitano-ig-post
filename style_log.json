@@ -420,6 +420,63 @@
   "item": "tab",
   "badge": "circle_blue"
  },
+ "229_miryoku_okane_no_soudan": {
+  "shape": "tilt",
+  "item": "tab",
+  "badge": "circle_yellow"
+ },
+ "230_miryoku_line_yoru_soudan": {
+  "shape": "leaf",
+  "badge": "circle_yellow"
+ },
+ "231_miryoku_muryou_doko_made": {
+  "shape": "round"
+ },
+ "232_company_onayami_betsu": {
+  "shape": "frame"
+ },
+ "233_faq_tachiai_iru": {
+  "shape": "tilt",
+  "item": "outline",
+  "badge": "circle_yellow"
+ },
+ "234_mame_naitoi": {
+  "shape": "tilt"
+ },
+ "235_mame_karakusa": {
+  "shape": "frame"
+ },
+ "236_mame_yane_omosa": {
+  "shape": "round",
+  "item": "card",
+  "badge": "square_blue"
+ },
+ "237_mame_ame_yanda_ato": {
+  "shape": "rect",
+  "item": "bar",
+  "badge": "circle_blue"
+ },
+ "238_mame_ame_no_oto": {
+  "item": "tab",
+  "badge": "square_blue",
+  "shape": "arch"
+ },
+ "239_mame_gaiheki_bankin": {
+  "shape": "frame",
+  "item": "card",
+  "badge": "circle_blue"
+ },
+ "240_season_natane_tsuyu": {
+  "item": "bar",
+  "badge": "square_blue"
+ },
+ "241_season_chuuko_mae": {
+  "shape": "tilt",
+  "badge": "circle_blue"
+ },
+ "242_komari_kawara_zure": {
+  "shape": "rect"
+ },
  "31_season_jikka": {
   "shape": "leaf",
   "item": "outline",

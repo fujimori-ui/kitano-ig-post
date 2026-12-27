@@ -739,15 +739,85 @@
   "start": 134.0,
   "len": 8.5
  },
+ "229_miryoku_okane_no_soudan": {
+  "track": "audiostock_41613.mp3",
+  "start": 74.5,
+  "len": 10.5
+ },
  "22_mame_taifu": {
   "track": "audiostock_1085297.mp3",
   "start": 1.0,
   "len": 10.5
  },
+ "230_miryoku_line_yoru_soudan": {
+  "track": "audiostock_41606.mp3",
+  "start": 138.0,
+  "len": 8.5
+ },
+ "231_miryoku_muryou_doko_made": {
+  "track": "audiostock_1085297.mp3",
+  "start": 31.0,
+  "len": 11.0
+ },
+ "232_company_onayami_betsu": {
+  "track": "audiostock_41613.mp3",
+  "start": 71.5,
+  "len": 9.0
+ },
+ "233_faq_tachiai_iru": {
+  "track": "audiostock_1085297.mp3",
+  "start": 30.5,
+  "len": 10.0
+ },
+ "234_mame_naitoi": {
+  "track": "audiostock_41613.mp3",
+  "start": 77.5,
+  "len": 11.0
+ },
+ "235_mame_karakusa": {
+  "track": "audiostock_1085297.mp3",
+  "start": 32.0,
+  "len": 9.0
+ },
+ "236_mame_yane_omosa": {
+  "track": "audiostock_41613.mp3",
+  "start": 100.0,
+  "len": 11.0
+ },
+ "237_mame_ame_yanda_ato": {
+  "track": "audiostock_1085297.mp3",
+  "start": 33.0,
+  "len": 8.5
+ },
+ "238_mame_ame_no_oto": {
+  "track": "audiostock_41613.mp3",
+  "start": 103.0,
+  "len": 10.5
+ },
+ "239_mame_gaiheki_bankin": {
+  "track": "audiostock_1085297.mp3",
+  "start": 34.0,
+  "len": 8.0
+ },
  "23_sign_10to15": {
   "track": "audiostock_41606.mp3",
   "start": 132.0,
   "len": 11.4
+ },
+ "240_season_natane_tsuyu": {
+  "track": "audiostock_1085297.mp3",
+  "start": 35.0,
+  "len": 8.5
+ },
+ "241_season_chuuko_mae": {
+  "track": "audiostock_41606.mp3",
+  "start": 174.5,
+  "len": 8.5
+ },
+ "242_komari_kawara_zure": {
+  "track": "audiostock_41613.mp3",
+  "start": 68.5,
+  "len": 8.0
  },
  "24_news_tenken_3bai": {
   "track": "audiostock_1085297.mp3",
