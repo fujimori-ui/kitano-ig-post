@@ -2104,6 +2104,21 @@
    },
    "wp": "https://www.kashiba-yanereform.com/news/ig-242-komari-kawara-zure/",
    "wp_id": 558
+  },
+  "232_company_onayami_betsu": {
+   "date": "2026-12-28 20:04",
+   "media_id": "17921579652556653",
+   "url": "https://www.instagram.com/reel/DhfWjw8sKW_/",
+   "category": "company",
+   "slot": "evening",
+   "gbp_post": {
+    "name": "accounts/117464630818381172478/locations/1380594875886825358/localPosts/2825174285065706366",
+    "state": "PROCESSING",
+    "url": "https://local.google.com/place?id=6100690049524066194&use=posts&lpsid=CAIQACoeChxtc3BfaDpoNlBucFEwWHhPcTd2Z3A2ZVN4bGVR",
+    "date": "2026-12-28 20:04"
+   },
+   "wp": "https://www.kashiba-yanereform.com/news/ig-232-company-onayami-betsu/",
+   "wp_id": 560
   }
  },
  "replaced": {
