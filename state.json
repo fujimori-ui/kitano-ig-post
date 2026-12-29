@@ -2542,5 +2542,20 @@
   ],
   "made": {},
   "checked": "2026-12-30 02:30"
- }
+ },
+ "rerun": [
+  "135_jirei_mune_bankin_koukan_story",
+  "132_jirei_kabegiwa_amamori_story",
+  "126_genba_tatedoi_story",
+  "136_jirei_mune_tsuminaoshi_story",
+  "133_jirei_kasagi_tatehira_story",
+  "172_genba_k_tanidoi_koukan_story",
+  "157_genba_y_yane_polyca_story",
+  "40_hafu_galva",
+  "141_genba_bankin_kakou_story",
+  "130_jirei_kawara_zure_story",
+  "131_jirei_terasu_namiita_story",
+  "129_genba_amadoi_souji_story",
+  "134_jirei_hisashi_koukan_story"
+ ]
 }
