@@ -99,6 +99,11 @@ def next_item(state, slug=None, posted=None):
     if slug:
         return slug if slug in items else None
     posted = state["posted"] if posted is None else posted
+    # 日付指定の投稿(day_YYYYMMDD_名前。年賀のごあいさつ等)は、その日になったら何より先に出す(2026-12-30)
+    for s in items:
+        if s.startswith("day_") and s not in posted and day_ready(s):
+            return s
+    items = [s for s in items if not s.startswith("day_")]   # その日以外は順番に入れない
     # 毎月のチラシ(flyer_YYYYMM)は配った月のうちに必ず出したいので先に(ただし早すぎる月のものはまだ出さない)
     for s in items:
         if s.startswith("flyer_") and s not in posted and flyer_ready(s):
@@ -178,6 +183,16 @@ def is_web(slug):
 def web_waiting(state):
     """まだ出していないWEB施工実績の投稿(結果メール用)"""
     return [s for s in all_items() if is_web(s) and (s not in state["posted"] or state["posted"][s].get("requeue"))]
+
+
+def day_ready(slug):
+    """day_YYYYMMDD_名前 は、その日から2日後まで投稿してよい(当日に失敗しても予備で出せるように)。それ以外の日は出さない"""
+    ymd = slug.split("_")[1] if slug.count("_") else ""
+    try:
+        day = datetime.datetime.strptime(ymd, "%Y%m%d").date()
+    except ValueError:
+        return False
+    return day <= datetime.date.today() <= day + datetime.timedelta(days=2)
 
 
 def flyer_ready(slug):

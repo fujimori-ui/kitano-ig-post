@@ -2122,5 +2122,16 @@
   "speed": 0.8,
   "extra": 0.5,
   "end": "still"
+ },
+ "day_20270101_nenga": {
+  "family": "spotlight",
+  "head": "down",
+  "foot": "fade_in",
+  "big": "blinds",
+  "small": "wipe_flat",
+  "order": "big_first",
+  "speed": 1.0,
+  "extra": 0.5,
+  "end": "shine"
  }
 }
