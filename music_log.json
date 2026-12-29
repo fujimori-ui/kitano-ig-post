@@ -522,7 +522,7 @@
  "189_season_kyoufuu_mae": {
   "track": "audiostock_41606.mp3",
   "start": 64.0,
-  "len": 8.5
+  "len": 10.2
  },
  "18_komari_namiita": {
   "track": "audiostock_1085297.mp3",
@@ -532,7 +532,7 @@
  "190_mame_totan_kugi": {
   "track": "audiostock_41613.mp3",
   "start": 81.0,
-  "len": 8.2
+  "len": 9.7
  },
  "191_faq_sumi_nagara": {
   "track": "audiostock_41606.mp3",
@@ -542,7 +542,7 @@
  "192_mame_sain_genin": {
   "track": "audiostock_1085297.mp3",
   "start": 19.0,
-  "len": 11.0
+  "len": 12.7
  },
  "193_komari_kabegiwa": {
   "track": "audiostock_41613.mp3",
@@ -552,32 +552,32 @@
  "194_mame_ashiba": {
   "track": "audiostock_41606.mp3",
   "start": 68.0,
-  "len": 9.5
+  "len": 11.2
  },
  "195_miryoku_tanki_kouji": {
   "track": "audiostock_1085297.mp3",
   "start": 18.0,
-  "len": 9.0
+  "len": 10.7
  },
  "196_mame_hiyou_kimaru": {
   "track": "audiostock_41613.mp3",
   "start": 113.5,
-  "len": 10.0
+  "len": 11.7
  },
  "197_season_ochiba_ato": {
   "track": "audiostock_1085297.mp3",
   "start": 20.0,
-  "len": 11.0
+  "len": 12.7
  },
  "198_mame_hisashi_yakuwari": {
   "track": "audiostock_41613.mp3",
   "start": 117.5,
-  "len": 8.5
+  "len": 10.2
  },
  "199_mame_mizu_nagare": {
   "track": "audiostock_1085297.mp3",
   "start": 21.0,
-  "len": 9.5
+  "len": 11.2
  },
  "19_mame_timing": {
   "track": "audiostock_41606.mp3",
@@ -587,32 +587,32 @@
  "200_mame_slate_toha": {
   "track": "audiostock_41613.mp3",
   "start": 122.0,
-  "len": 9.5
+  "len": 11.2
  },
  "201_miryoku_koke_mikiwame": {
   "track": "audiostock_1085297.mp3",
   "start": 22.0,
-  "len": 8.5
+  "len": 10.2
  },
  "202_mame_tenmado_amamori": {
   "track": "audiostock_41606.mp3",
   "start": 96.5,
-  "len": 11.0
+  "len": 12.7
  },
  "203_season_fuyu_kitagawa": {
   "track": "audiostock_1085297.mp3",
   "start": 22.5,
-  "len": 9.5
+  "len": 11.2
  },
  "204_miryoku_hyakunen_saki": {
   "track": "audiostock_41613.mp3",
   "start": 5.0,
-  "len": 8.5
+  "len": 10.2
  },
  "205_mame_amadoi_sozai": {
   "track": "audiostock_1085297.mp3",
   "start": 23.5,
-  "len": 8.4
+  "len": 10.1
  },
  "206_komari_kusa_haeteru": {
   "track": "audiostock_41606.mp3",
@@ -627,12 +627,12 @@
  "208_mame_antenna_mawari": {
   "track": "audiostock_1085297.mp3",
   "start": 24.5,
-  "len": 12.9
+  "len": 14.6
  },
  "209_miryoku_soudan_shiyasui": {
   "track": "audiostock_41606.mp3",
   "start": 76.0,
-  "len": 10.0
+  "len": 11.7
  },
  "20_mame_noboranai": {
   "track": "audiostock_1085297.mp3",
@@ -642,22 +642,22 @@
  "210_mame_noki_no_de": {
   "track": "audiostock_41613.mp3",
   "start": 8.0,
-  "len": 10.5
+  "len": 12.2
  },
  "211_season_kibishii_samusa": {
   "track": "audiostock_1085297.mp3",
   "start": 25.5,
-  "len": 10.0
+  "len": 11.7
  },
  "212_miryoku_komatta_toki": {
   "track": "audiostock_41606.mp3",
   "start": 92.5,
-  "len": 11.0
+  "len": 12.7
  },
  "213_mame_tori_no_su": {
   "track": "audiostock_1085297.mp3",
   "start": 26.0,
-  "len": 9.5
+  "len": 11.2
  },
  "214_faq_yane_hirosa": {
   "track": "audiostock_41613.mp3",
@@ -672,22 +672,22 @@
  "216_mame_hanakakushi": {
   "track": "audiostock_41606.mp3",
   "start": 115.5,
-  "len": 11.5
+  "len": 13.2
  },
  "217_miryoku_jidai_no_yane": {
   "track": "audiostock_41613.mp3",
   "start": 14.0,
-  "len": 8.5
+  "len": 10.2
  },
  "218_season_haru_ichiban": {
   "track": "audiostock_1085297.mp3",
   "start": 28.5,
-  "len": 8.0
+  "len": 9.7
  },
  "219_mame_yukidome": {
   "track": "audiostock_41613.mp3",
   "start": 38.5,
-  "len": 8.0
+  "len": 9.7
  },
  "21_mame_houmon": {
   "track": "audiostock_41606.mp3",
@@ -702,12 +702,12 @@
  "221_miryoku_genba_kufuu": {
   "track": "audiostock_1085297.mp3",
   "start": 28.0,
-  "len": 10.4
+  "len": 12.1
  },
  "222_mame_enkiri": {
   "track": "audiostock_41613.mp3",
   "start": 42.0,
-  "len": 9.0
+  "len": 10.7
  },
  "223_faq_totan_dousuru": {
   "track": "audiostock_41606.mp3",
@@ -717,32 +717,32 @@
  "224_mame_kawara_wareru_wake": {
   "track": "audiostock_1085297.mp3",
   "start": 29.5,
-  "len": 8.7
+  "len": 10.4
  },
  "225_miryoku_moreru_mae": {
   "track": "audiostock_41613.mp3",
   "start": 35.5,
-  "len": 11.0
+  "len": 12.7
  },
  "226_mame_yane_iro": {
   "track": "audiostock_41606.mp3",
   "start": 126.5,
-  "len": 9.5
+  "len": 11.2
  },
  "227_season_fuyu_hareta_hi": {
   "track": "audiostock_41613.mp3",
   "start": 45.0,
-  "len": 9.5
+  "len": 11.2
  },
  "228_mame_yokonaguri_ame": {
   "track": "audiostock_41606.mp3",
   "start": 134.0,
-  "len": 8.5
+  "len": 10.2
  },
  "229_miryoku_okane_no_soudan": {
   "track": "audiostock_41613.mp3",
   "start": 74.5,
-  "len": 10.5
+  "len": 12.2
  },
  "22_mame_taifu": {
   "track": "audiostock_1085297.mp3",
@@ -752,12 +752,12 @@
  "230_miryoku_line_yoru_soudan": {
   "track": "audiostock_41606.mp3",
   "start": 138.0,
-  "len": 8.5
+  "len": 10.2
  },
  "231_miryoku_muryou_doko_made": {
   "track": "audiostock_1085297.mp3",
   "start": 31.0,
-  "len": 11.0
+  "len": 12.7
  },
  "232_company_onayami_betsu": {
   "track": "audiostock_41613.mp3",
@@ -767,37 +767,37 @@
  "233_faq_tachiai_iru": {
   "track": "audiostock_1085297.mp3",
   "start": 30.5,
-  "len": 10.0
+  "len": 11.7
  },
  "234_mame_naitoi": {
   "track": "audiostock_41613.mp3",
   "start": 77.5,
-  "len": 11.0
+  "len": 12.7
  },
  "235_mame_karakusa": {
   "track": "audiostock_1085297.mp3",
   "start": 32.0,
-  "len": 9.0
+  "len": 10.7
  },
  "236_mame_yane_omosa": {
   "track": "audiostock_41613.mp3",
   "start": 100.0,
-  "len": 11.0
+  "len": 12.7
  },
  "237_mame_ame_yanda_ato": {
   "track": "audiostock_1085297.mp3",
   "start": 33.0,
-  "len": 8.5
+  "len": 10.2
  },
  "238_mame_ame_no_oto": {
   "track": "audiostock_41613.mp3",
   "start": 103.0,
-  "len": 10.5
+  "len": 12.2
  },
  "239_mame_gaiheki_bankin": {
   "track": "audiostock_1085297.mp3",
   "start": 34.0,
-  "len": 8.0
+  "len": 9.7
  },
  "23_sign_10to15": {
   "track": "audiostock_41606.mp3",
@@ -807,12 +807,12 @@
  "240_season_natane_tsuyu": {
   "track": "audiostock_1085297.mp3",
   "start": 35.0,
-  "len": 8.5
+  "len": 10.2
  },
  "241_season_chuuko_mae": {
   "track": "audiostock_41606.mp3",
   "start": 174.5,
-  "len": 8.5
+  "len": 10.2
  },
  "242_komari_kawara_zure": {
   "track": "audiostock_41613.mp3",
@@ -857,7 +857,7 @@
  "31_season_jikka": {
   "track": "audiostock_41606.mp3",
   "start": 160.5,
-  "len": 8.0
+  "len": 9.7
  },
  "32_mame_cooling_off": {
   "track": "audiostock_1085297.mp3",
@@ -916,8 +916,8 @@
  },
  "43_blog_shimi": {
   "track": "audiostock_41606.mp3",
-  "start": 228.0,
-  "len": 8.0
+  "start": 178.5,
+  "len": 9.7
  },
  "44_news_toiawase57": {
   "track": "audiostock_1085297.mp3",
@@ -952,22 +952,22 @@
  "50_mame_amamori_genin": {
   "track": "audiostock_1085297.mp3",
   "start": 39.0,
-  "len": 9.5
+  "len": 11.2
  },
  "51_mame_cover_fukikae": {
   "track": "audiostock_41606.mp3",
   "start": 94.5,
-  "len": 9.5
+  "len": 11.2
  },
  "52_mame_koke": {
   "track": "audiostock_1085297.mp3",
   "start": 43.0,
-  "len": 10.1
+  "len": 11.7
  },
  "53_mame_shikkui": {
   "track": "audiostock_41606.mp3",
-  "start": 180.5,
-  "len": 11.0
+  "start": 181.5,
+  "len": 12.7
  },
  "54_komari_mune_bankin_sabi": {
   "track": "audiostock_1085297.mp3",
@@ -982,37 +982,37 @@
  "56_mame_amadoi_buhin": {
   "track": "audiostock_1085297.mp3",
   "start": 51.0,
-  "len": 9.0
+  "len": 10.7
  },
  "57_mame_yane_miwake": {
   "track": "audiostock_41606.mp3",
-  "start": 33.5,
-  "len": 9.0
+  "start": 33.0,
+  "len": 10.7
  },
  "58_mame_kasagi": {
   "track": "audiostock_1085297.mp3",
   "start": 25.0,
-  "len": 10.5
+  "len": 12.2
  },
  "59_mame_tani_bankin": {
   "track": "audiostock_41606.mp3",
   "start": 195.5,
-  "len": 8.5
+  "len": 10.2
  },
  "60_mame_namiita_sozai": {
   "track": "audiostock_1085297.mp3",
-  "start": 35.5,
-  "len": 8.5
+  "start": 36.0,
+  "len": 10.2
  },
  "61_mame_amamori_oukyu": {
   "track": "audiostock_41606.mp3",
   "start": 221.0,
-  "len": 10.5
+  "len": 12.2
  },
  "62_mame_galva": {
   "track": "audiostock_1085297.mp3",
   "start": 54.5,
-  "len": 9.0
+  "len": 10.7
  },
  "63_chuui_saitama_shobun": {
   "track": "audiostock_41606.mp3",
@@ -1062,17 +1062,17 @@
  "72_season_aki_tenken": {
   "track": "audiostock_1085297.mp3",
   "start": 7.0,
-  "len": 10.0
+  "len": 11.7
  },
  "73_season_veranda_haisui": {
   "track": "audiostock_41606.mp3",
   "start": 19.0,
-  "len": 9.5
+  "len": 11.2
  },
  "74_season_osouji_mado": {
   "track": "audiostock_1085297.mp3",
   "start": 9.5,
-  "len": 10.0
+  "len": 11.7
  },
  "75_komari_hafu": {
   "track": "audiostock_41606.mp3",
@@ -1092,37 +1092,37 @@
  "78_mame_yane_sanso": {
   "track": "audiostock_1085297.mp3",
   "start": 17.0,
-  "len": 10.2
+  "len": 11.9
  },
  "79_mame_coking_toha": {
   "track": "audiostock_41606.mp3",
   "start": 145.5,
-  "len": 10.0
+  "len": 11.7
  },
  "80_mame_tatehira_toha": {
   "track": "audiostock_1085297.mp3",
   "start": 19.5,
-  "len": 8.5
+  "len": 10.2
  },
  "81_mame_jishin_ato": {
   "track": "audiostock_41606.mp3",
   "start": 155.5,
-  "len": 10.0
+  "len": 11.7
  },
  "82_mame_kawara_zure": {
   "track": "audiostock_1085297.mp3",
   "start": 21.5,
-  "len": 9.5
+  "len": 11.1
  },
  "83_mame_amadoi_kanagu": {
   "track": "audiostock_41606.mp3",
   "start": 28.5,
-  "len": 9.5
+  "len": 11.2
  },
  "84_mame_bubun_shuuri": {
   "track": "audiostock_1085297.mp3",
   "start": 24.0,
-  "len": 9.5
+  "len": 11.2
  },
  "85_chuui_kaiketsu_navi": {
   "track": "audiostock_41613.mp3",
@@ -1191,18 +1191,18 @@
  },
  "94_season_nennai_shuuri": {
   "track": "audiostock_41606.mp3",
-  "start": 38.0,
-  "len": 11.0
+  "start": 37.5,
+  "len": 12.7
  },
  "95_season_fuyu_kaze_oto": {
   "track": "audiostock_1085297.mp3",
   "start": 27.5,
-  "len": 10.0
+  "len": 11.7
  },
  "96_season_fuyu_terasu": {
   "track": "audiostock_41606.mp3",
   "start": 62.0,
-  "len": 10.5
+  "len": 12.2
  },
  "97_komari_slate_ware": {
   "track": "audiostock_1085297.mp3",
@@ -1217,7 +1217,7 @@
  "99_mame_ketsuro_amamori": {
   "track": "audiostock_1085297.mp3",
   "start": 46.0,
-  "len": 8.5
+  "len": 10.2
  },
  "day_20270101_nenga": {
   "track": "audiostock_41606.mp3",

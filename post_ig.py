@@ -93,7 +93,7 @@ def all_items():
     return sorted(p.stem for p in POSTS.glob("*.jpg") if (POSTS / f"{p.stem}.txt").exists())
 
 
-def next_item(state, slug=None, posted=None):
+def next_item(state, slug=None, posted=None, slot=None):
     """次に出す1本。posted を渡すと state の代わりにその dict(slug→{"date":..}) を使う(予定表示用)。"""
     items = all_items()
     if slug:
@@ -104,6 +104,13 @@ def next_item(state, slug=None, posted=None):
         if s.startswith("day_") and s not in posted and day_ready(s):
             return s
     items = [s for s in items if not s.startswith("day_")]   # その日以外は順番に入れない
+    # 施工事例の出し直し(2026-12-30 ユーザー「施工事例 昔のだしたものも再度だしてもOKか」→実施):
+    # 施工事例は ほかの種類の3〜10倍見られるのに、新しい現場写真が無く 11/24 で止まっていた。
+    # state.json の "rerun"(出し直す順のリスト)に入っているものを、朝の枠に1日1本ずつ出す。新着情報(ホームページ)には重ねて出さない
+    if slot == "morning":
+        for s in state.get("rerun", []):
+            if s in items:
+                return s
     # 毎月のチラシ(flyer_YYYYMM)は配った月のうちに必ず出したいので先に(ただし早すぎる月のものはまだ出さない)
     for s in items:
         if s.startswith("flyer_") and s not in posted and flyer_ready(s):
@@ -297,7 +304,7 @@ def main():
         log(f"RESULT: ALREADY_POSTED 今日の{SLOTS[slot]}の分は投稿済みです")
         return
     warn = flyer_warning() if slot == "morning" else ""
-    item = next_item(state, slug)
+    item = next_item(state, slug, slot=slot)
     if not item:
         log("RESULT: QUEUE_EMPTY 投稿できるネタがありません(posts/ に新しい画像と本文を追加してください)" + warn)
         return
@@ -340,16 +347,22 @@ def main():
                                      "note": "API は action is blocked を返したが投稿は出ている可能性大。アプリで確認"}
             if slot:
                 state["posted"][item]["slot"] = slot
+            state["rerun"] = [x for x in state.get("rerun", []) if x != item]   # 出し直しの列からは外す(翌朝に同じものを重ねて出さない)
             STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
             log(f"RESULT: UNCONFIRMED {item} Instagram が「action is blocked」を返しました。投稿は出ていることが多いので、"
                 f"アプリで確認してください(出ていなければ --slug {item} で出し直し)。マイビジネス・新着情報は出していません")
             return
         raise
+    is_rerun = not slug and item in state.get("rerun", []) and bool(old.get("date"))
     state["posted"][item] = {"date": time.strftime("%Y-%m-%d %H:%M"), "media_id": mid, "url": url, "category": category(item)}
+    if is_rerun:   # 出し直し: 前の記録(新着情報の記事など)は残し、最初の投稿のURLも控える
+        state["posted"][item] = {**old, **state["posted"][item], "rerun": True,
+                                 "first": old.get("first") or {"date": old.get("date", ""), "url": old.get("url", "")}}
+        state["rerun"] = [x for x in state["rerun"] if x != item]
     wsrc = state.get("works", {}).get("made", {}).get(item)
     if wsrc:   # ホームページの施工実績から作った投稿 → 元記事のURLも記録
         state["posted"][item]["works_url"] = wsrc.get("url", "")
-    if old.get("wp"):
+    if old.get("wp") and not is_rerun:
         state["posted"][item]["wp_refresh"] = True   # 出し直し → ホームページの記事も新しい内容で上書き(wp_post.py)
     if slot:
         state["posted"][item]["slot"] = slot
@@ -401,7 +414,7 @@ def main():
     # ホームページの「新着情報」(ブログ)にも同じ内容を投稿(2026-10-29〜。鍵がある時だけ。失敗しても止めない)
     try:
         import wp_post
-        if manual_blog:
+        if manual_blog or is_rerun:   # 出し直しは新着情報に重ねて出さない
             raise StopIteration
         if wp_post.configured() and state.get("wp_auto", True):
             wurl = wp_post.post_for(item, state)

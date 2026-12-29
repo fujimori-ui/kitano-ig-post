@@ -259,8 +259,121 @@ def draw(fr, kind, im, y0, p, now, s, d):
                 fr.paste(z.crop((k * sw, 0, k * sw + cut, ph)), (k * sw, y))
 
 
+# ---------------- つかみ(出だし) ----------------
+# 2026-12-30 閲覧数の改善(ユーザー指示「動画の出だしを変える」):
+# 白い画面から始まると すぐ飛ばされる(平均2秒しか見られていなかった)ので、最初のコマから
+# 実際の写真を画面いっぱいに出し、大きな見出しを重ねる。そのあと横へ流れて いつもの動きが始まる。
+OPEN = 1.7        # つかみを見せる秒数
+OPEN_OUT = 0.35   # つかみが横へ流れて消える秒数
+OPEN_FALLBACK = ["work_01_sealing.jpg", "work_02_bankin.jpg", "work_03_check.jpg", "work_04_check2.jpg",
+                 "work_05_roof.jpg", "work_07_caulk.jpg", "truck_01.jpg", "truck_02.jpg", "truck_03.jpg"]
+_CONTENT_CACHE = {}
+
+
+def opening_info(slug):
+    """つかみ用の (見出しの行リスト, 写真のパス, focus)。写真が無ければ None"""
+    import re
+    name = slug.split("_", 1)[1] if "_" in slug else slug
+    if not _CONTENT_CACHE:
+        for f in sorted((HERE / "content").glob("*.json")):
+            try:
+                data = json.loads(f.read_text(encoding="utf-8"))
+            except Exception:
+                continue
+            for it in data if isinstance(data, list) else []:
+                if isinstance(it, dict) and it.get("slug"):
+                    _CONTENT_CACHE[it["slug"]] = it
+        _CONTENT_CACHE["_"] = {}
+    it = _CONTENT_CACHE.get(name, {})
+    title = it.get("title", "")
+    if not title:
+        txt = POSTS / f"{slug}.txt"
+        title = txt.read_text(encoding="utf-8").strip().split("\n", 1)[0] if txt.exists() else ""
+        title = re.sub(r"[^\w\s、。！？!?・「」『』（）()〜ー～%％-]", "", title).strip()
+    lines = [ln.strip() for ln in title.split("\n") if ln.strip()]
+    ph, focus = it.get("photo", ""), it.get("focus", 0.5)
+    if not ph:
+        try:
+            import make_posts
+            ph = make_posts.DEFAULT_PHOTOS.get(name, "")
+        except Exception:
+            ph = ""
+    first = ph.split("+")[0] if ph else ""
+    if "@" in first:
+        first, fc = first.split("@", 1)
+        try:
+            focus = float(fc)
+        except ValueError:
+            pass
+    hd = HERE / "photos_hd"
+    if not first or first.startswith("illust_") or not (hd / first).exists():
+        cands = [x for x in OPEN_FALLBACK if (hd / x).exists()]
+        if not cands:
+            return None
+        first, focus = cands[zlib.crc32(slug.encode()) % len(cands)], 0.5
+    return (lines, hd / first, focus) if lines else None
+
+
+def opening_frames(slug):
+    """つかみのコマを返す関数 f(t) (t=0〜OPEN)。作れないときは None"""
+    info = opening_info(slug)
+    if not info:
+        return None
+    try:
+        import make_posts as mp
+        lines, path, focus = info
+        Z = 1.07
+        big = mp.cover(Image.open(path).convert("RGB"), int(VW * Z), int(VH * Z), focus=focus)
+    except Exception as e:
+        print(f"(つかみ無し {slug}: {e})")
+        return None
+    # 見出し: 黄色い帯に黒い太字(いつもの題名と同じ見た目)を大きく。上下はリールのボタン類に隠れない位置に
+    size = 96
+    while size > 52:
+        f = mp.font(size)
+        ls = []
+        for ln in lines:
+            ls += mp.wrap(ln, f, VW - 150)
+        if (len(ls) == len(lines) or size <= 58) and len(ls) <= 4:   # 行が途中で折れて1文字だけ残らないよう、まず字を小さくする
+            break
+        size -= 6
+    lh = int(size * 1.42)
+    ov = Image.new("RGBA", (VW, VH), (0, 0, 0, 0))
+    d = ImageDraw.Draw(ov)
+    hh = lh * len(ls)
+    y0 = 1010 - hh // 2
+    shade = Image.new("L", (1, VH), 0)   # 見出しの後ろをうっすら暗く(写真が明るくても読めるように)
+    for y in range(VH):
+        k = max(0.0, 1 - abs(y - 1010) / (hh / 2 + 260))
+        shade.putpixel((0, y), int(150 * k))
+    ov.paste(Image.new("RGBA", (VW, VH), (8, 28, 58, 255)), (0, 0), shade.resize((VW, VH)))
+    t, b = f.getbbox("庇あサビ？", anchor="ls")[1::2]
+    y = y0
+    for ln in ls:
+        w = f.getlength(ln)
+        x = (VW - w) / 2
+        d.rounded_rectangle([x - 22, y, x + w + 22, y + size + 22], radius=12, fill=YELLOW + (255,))
+        d.text((x, y + (size + 22) / 2 - (t + b) / 2), ln, font=f, fill=(35, 24, 21, 255), anchor="ls")
+        y += lh
+    fs = mp.font(40)
+    lab = "北野工作所｜香芝市の屋根・雨漏り修理"
+    w = fs.getlength(lab)
+    d.rounded_rectangle([(VW - w) / 2 - 30, y0 - 110, (VW + w) / 2 + 30, y0 - 36], radius=37, fill=BLUE + (255,))
+    d.text(((VW - w) / 2, y0 - 100), lab, font=fs, fill=(255, 255, 255, 255))
+
+    def frame(tt):
+        z = 1 + (Z - 1) * min(1.0, max(0.0, tt / OPEN))
+        w, h = int(VW * z), int(VH * z)
+        im = big.resize((w, h), Image.BILINEAR).crop(((w - VW) // 2, (h - VH) // 2, (w - VW) // 2 + VW, (h - VH) // 2 + VH))
+        im.paste(ov, (0, 0), ov)
+        return im
+    return frame
+
+
 def make(slug, log=None, order=None):
     card = Image.open(POSTS / f"{slug}.jpg").convert("RGB")
+    opening = opening_frames(slug)
+    lead = OPEN if opening else 0.0
     blocks = find_blocks(card)
     pat = choose_pattern(slug, log, order)
     sp = pat["speed"]
@@ -327,7 +440,7 @@ def make(slug, log=None, order=None):
             t += (0.75 if big else 0.4) * sp
     # 最後に止まって見せる時間も投稿ごとに変える(全体 8〜11 秒) → BGMの長さも投稿ごとに変わる
     total = max(8.0, t + 4.0) + pat["extra"]
-    nframes = int(total * FPS)
+    nframes = int((total + lead) * FPS)
     done = max([s + d for s, d, _, _ in plan] + [s + d for s, d, _ in focus]
                + ([hero[0] + hero[1]] if hero else []) + ([sum(scan)] if scan else [])
                + ([reveal[0] + reveal[1]] if reveal else []) + ([sum(camera[:2])] if camera else [0.0])) + 0.3
@@ -339,7 +452,7 @@ def make(slug, log=None, order=None):
     out = POSTS / f"{slug}.mp4"
     cmd = ["ffmpeg", "-y", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{VW}x{VH}", "-r", str(FPS), "-i", "-",
-           "-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=r=44100:cl=stereo",
+           "-f", "lavfi", "-t", f"{total + lead:.2f}", "-i", "anullsrc=r=44100:cl=stereo",
            "-map", "0:v", "-map", "1:a",
            "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
            "-c:a", "aac", "-b:a", "96k", "-shortest", "-movflags", "+faststart", str(out)]
@@ -349,8 +462,13 @@ def make(slug, log=None, order=None):
     bg.paste(Image.new("RGB", (VW, VH - OY - FOOT), BLUE), (0, OY + FOOT))  # フッターの青を下まで
     pieces = [(s, d, kind, card.crop((0, y0, W, y1)), y0) for s, d, kind, (y0, y1) in plan]
 
+    last_open = None
     for i in range(nframes):
-        now = i / FPS
+        now = i / FPS - lead   # つかみの分だけ、いつもの動きを後ろへずらす
+        if now < 0:
+            last_open = opening(now + lead)
+            ff.stdin.write(last_open.tobytes())
+            continue
         fr = bg.copy()
         if now < foot_end:  # フッターが出そろうまでは下の青も白から始める
             fr.paste(WHITE, (0, OY + FOOT, VW, VH))
@@ -376,6 +494,8 @@ def make(slug, log=None, order=None):
             draw_shine(fr, now - settled - 0.4)
         elif end == "zoom" and now > settled:
             fr = zoom_frame(fr, 1 + 0.035 * ease((now - settled) / max(0.1, total - settled)))
+        if last_open is not None and now < OPEN_OUT:   # つかみは左へ流れて消える
+            fr.paste(last_open, (-int(VW * ease(now / OPEN_OUT)), 0))
         ff.stdin.write(fr.tobytes())
     ff.stdin.close()
     if ff.wait() != 0:
