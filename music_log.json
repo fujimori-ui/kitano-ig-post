@@ -819,10 +819,70 @@
   "start": 68.5,
   "len": 8.0
  },
+ "243_komari_hane_ato": {
+  "track": "audiostock_41606.mp3",
+  "start": 186.5,
+  "len": 10.2
+ },
+ "244_komari_amadoi_tsugime": {
+  "track": "audiostock_41613.mp3",
+  "start": 106.0,
+  "len": 12.7
+ },
+ "245_komari_amadare_suji": {
+  "track": "audiostock_41606.mp3",
+  "start": 2.5,
+  "len": 12.2
+ },
+ "246_season_amadoi_kooru": {
+  "track": "audiostock_41613.mp3",
+  "start": 109.5,
+  "len": 10.2
+ },
+ "247_mame_nojiita": {
+  "track": "audiostock_41606.mp3",
+  "start": 12.0,
+  "len": 11.2
+ },
+ "248_mame_roofing_sheet": {
+  "track": "audiostock_41613.mp3",
+  "start": 2.0,
+  "len": 10.2
+ },
+ "249_mame_amaosae": {
+  "track": "audiostock_41606.mp3",
+  "start": 23.0,
+  "len": 12.7
+ },
  "24_news_tenken_3bai": {
   "track": "audiostock_1085297.mp3",
   "start": 11.0,
   "len": 9.0
+ },
+ "250_mame_kankimune": {
+  "track": "audiostock_41613.mp3",
+  "start": 15.0,
+  "len": 9.7
+ },
+ "251_komari_yane_no_ue_mono": {
+  "track": "audiostock_41606.mp3",
+  "start": 5.5,
+  "len": 10.2
+ },
+ "252_komari_amadoi_shiroppoi": {
+  "track": "audiostock_1085297.mp3",
+  "start": 35.5,
+  "len": 9.7
+ },
+ "253_komari_tatedoi_deguchi": {
+  "track": "audiostock_41606.mp3",
+  "start": 8.5,
+  "len": 12.7
+ },
+ "254_komari_carport_amadoi": {
+  "track": "audiostock_1085297.mp3",
+  "start": 36.5,
+  "len": 11.7
  },
  "25_news_kimari_monku": {
   "track": "audiostock_41613.mp3",

@@ -477,6 +477,45 @@
  "242_komari_kawara_zure": {
   "shape": "rect"
  },
+ "244_komari_amadoi_tsugime": {
+  "shape": "leaf"
+ },
+ "246_season_amadoi_kooru": {
+  "item": "tab",
+  "badge": "square_blue",
+  "shape": "rect"
+ },
+ "247_mame_nojiita": {
+  "shape": "round",
+  "item": "card",
+  "badge": "circle_blue"
+ },
+ "248_mame_roofing_sheet": {
+  "shape": "slant",
+  "item": "bar",
+  "badge": "square_blue"
+ },
+ "249_mame_amaosae": {
+  "shape": "tilt",
+  "item": "tab",
+  "badge": "circle_blue"
+ },
+ "250_mame_kankimune": {
+  "item": "card",
+  "badge": "square_blue"
+ },
+ "251_komari_yane_no_ue_mono": {
+  "shape": "leaf"
+ },
+ "252_komari_amadoi_shiroppoi": {
+  "shape": "slant"
+ },
+ "253_komari_tatedoi_deguchi": {
+  "shape": "rect"
+ },
+ "254_komari_carport_amadoi": {
+  "shape": "slant"
+ },
  "31_season_jikka": {
   "shape": "leaf",
   "item": "outline",
