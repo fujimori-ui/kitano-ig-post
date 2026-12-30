@@ -1,0 +1,38 @@
+name: kitano-ig-insights
+
+# インスタの直近30日の数字を「読むだけ」。投稿や設定の変更はしない。手動のときだけ動く。
+# このリポは公開なので、数字はログや Artifacts に出さず、非公開リポ kitano-ig-private に保存する。
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "何日ぶん読むか"
+        default: "30"
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: fetch_insights.py
+          sparse-checkout-cone-mode: false
+      - name: 数字を読んで非公開リポに保存
+        env:
+          IG_TOKEN: ${{ secrets.KITANO_IG_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.PHOTOS_TOKEN }}
+          DAYS: ${{ inputs.days }}
+        run: |
+          set -e
+          python3 fetch_insights.py > /dev/null
+          P=repos/fujimori-ui/kitano-ig-private/contents/insights/insights.json
+          SHA=$(gh api $P -q .sha 2>/dev/null || true)
+          python3 - "$SHA" <<'PY'
+          import json, base64, sys
+          b = {"message": "update insights", "content": base64.b64encode(open("out/insights.json","rb").read()).decode()}
+          if sys.argv[1]: b["sha"] = sys.argv[1]
+          json.dump(b, open("put.json", "w"))
+          PY
+          gh api -X PUT $P --input put.json -q .commit.sha > /dev/null
+          echo saved
