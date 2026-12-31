@@ -19,6 +19,9 @@ jobs:
       - run: pip install requests
       - env:
           KITANO_WP_APP_PASS: ${{ secrets.KITANO_WP_APP_PASS }}
+          GBP_CLIENT_ID: ${{ secrets.GBP_CLIENT_ID }}
+          GBP_CLIENT_SECRET: ${{ secrets.GBP_CLIENT_SECRET }}
+          GBP_REFRESH_TOKEN: ${{ secrets.GBP_REFRESH_TOKEN }}
           FILE: ${{ github.event.inputs.file }}
           DRY: ${{ github.event.inputs.dry_run }}
         run: |
