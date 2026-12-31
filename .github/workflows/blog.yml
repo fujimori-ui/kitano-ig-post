@@ -1,0 +1,25 @@
+name: kitano-blog
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "記事ファイル(例 content/blog/blog_20261231.json)"
+        required: true
+      dry_run:
+        description: "true なら投稿せず内容を表示するだけ"
+        default: "true"
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - env:
+          KITANO_WP_APP_PASS: ${{ secrets.KITANO_WP_APP_PASS }}
+          FILE: ${{ github.event.inputs.file }}
+          DRY: ${{ github.event.inputs.dry_run }}
+        run: |
+          if [ "$DRY" = "true" ]; then python blog_post.py "$FILE" --dry; else python blog_post.py "$FILE"; fi
