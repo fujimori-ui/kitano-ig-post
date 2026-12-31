@@ -1,0 +1,49 @@
+{
+ "slug": "jirei_web_kabegiwa_bankin_m_story",
+ "n": 256,
+ "works_id": 586,
+ "works_url": "https://www.kashiba-yanereform.com/works/kabegiwa-bankin-m/",
+ "works_title": "屋根と外壁のさかい目の板金工事（香芝市 M様邸）",
+ "cap": "【動画で見る 施工事例】屋根と外壁のさかい目の板金工事🎬(香芝市)\n\n香芝市瓦口のM様邸で、屋根と外壁のさかい目まわりの工事を進めています。\n\n【施工前】\nテラス屋根と外壁のさかい目、屋根と壁がぶつかる所を確認しました。外壁には細いひび割れも見られました。\n\n【防水シート】\n屋根材の下に、雨を通さない防水シートを張っていきます。仕上がると見えなくなる部分ですが、家を雨から守る大事な所です。\n\n【壁ぎわの板金】\n壁ぎわには、雨水を受けて外へ流す板金（雨押え）を新しく取り付けました。角の部分も、すき間が出ないように板金を折って重ねています。\n\nなぜ大事？\n屋根と壁の「さかい目」は、雨もりの原因になりやすい場所です。板金やコーキング（すき間をうめる材料）がいたむと、そこから雨水が壁の中へ入ってしまいます。\n\nこんなサインがあれば点検を\n\n壁ぎわの板金が浮いている・サビている\n\nコーキングがひび割れている、やせている\n\n外壁にひび割れがある\n天井や壁に雨じみが出てきた\n\nご相談ください\n\nホームページの「施工実績」にも、この工事の写真をくわしく載せています。",
+ "scenes": [
+  {
+   "photo": "content/works_photos/kabegiwa-bankin-m/blog-kawaraguchi-m-kabegiwa-bankin-m-12.jpg",
+   "pill": "施工事例・香芝市",
+   "title": "屋根と外壁のさかい目の板金工事",
+   "sub": "香芝市瓦口のM様邸で、屋根と外壁のさかい目まわりの工事を進めています。",
+   "sec": 3.5
+  },
+  {
+   "photo": "content/works_photos/kabegiwa-bankin-m/blog-kawaraguchi-m-kabegiwa-bankin-m-04.jpg",
+   "pill": "① 施工前",
+   "title": "テラス屋根と外壁のさかい目",
+   "sub": "外壁には細いひび割れも見られました。",
+   "sec": 4.5
+  },
+  {
+   "photo": "content/works_photos/kabegiwa-bankin-m/blog-kawaraguchi-m-kabegiwa-bankin-m-27.jpg",
+   "pill": "② 作業中",
+   "title": "壁ぎわには、雨水を受けて外へ…",
+   "sub": "角の部分も、すき間が出ないように板金を折って重ねています。",
+   "sec": 4.0
+  },
+  {
+   "photo": "content/works_photos/kabegiwa-bankin-m/blog-kawaraguchi-m-kabegiwa-bankin-m-10.jpg",
+   "pill": "③ 施工後",
+   "title": "屋根と壁の「さかい目」は",
+   "sub": "板金やコーキング（すき間をうめる材料）がいたむと、そこから雨水が壁の中へ入ってしまいます。",
+   "sec": 4.0
+  }
+ ],
+ "end": {
+  "pill": "点検・お見積りは無料",
+  "title": "小さな工事こそ、お気軽に",
+  "lines": [
+   "「こんなことで頼んでいいのかな？」で大丈夫です。",
+   "創業106年、香芝市の屋根・雨樋・板金の専門店です。",
+   "★ 気になったら、まず無料点検をご利用ください。"
+  ],
+  "note": "お電話・LINE・DM(メッセージ)でどうぞ",
+  "sec": 5.5
+ }
+}

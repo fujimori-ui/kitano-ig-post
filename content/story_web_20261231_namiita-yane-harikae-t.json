@@ -1,0 +1,49 @@
+{
+ "slug": "jirei_web_namiita_yane_harikae_t_story",
+ "n": 255,
+ "works_id": 577,
+ "works_url": "https://www.kashiba-yanereform.com/works/namiita-yane-harikae-t/",
+ "works_title": "波板屋根の張り替え工事（香芝市 T様邸）",
+ "cap": "【動画で見る 施工事例】波板屋根の張り替え工事🎬(香芝市)\n\n香芝市五位堂のT様邸で、古くなった波板屋根の張り替えを行いました。\n\n【施工前】\n長年使われてきた波板の屋根です。色があせて、下の木の骨組みも日に焼けていました。\n\n【施工後】\nサビに強い金属の波板に張り替えました。ビスは傘つきのものを使い、1本ずつ波の山の部分にしっかり留めています。\n\n【壁ぎわの仕上げ】\n屋根と壁がぶつかる所は、雨水が入りやすい場所です。壁ぎわに水切りの板金を取り付け、雨が中に回らないように仕上げました。\n\nなぜ大事？\n波板は、年数がたつと硬くなって割れやすくなります。割れたり、留め具がゆるんだりしたままにすると、台風などの強い風で飛んでしまうことがあります。\n\nこんなサインがあれば点検を\n\n波板の色があせてきた・白っぽくなった\n\nひび割れや欠けがある\n風の日にバタバタと音がする\n\n留め具（フック・ビス）がサビている、抜けている\n\nご相談ください\n\nホームページの「施工実績」にも、この工事の写真をくわしく載せています。",
+ "scenes": [
+  {
+   "photo": "content/works_photos/namiita-yane-harikae-t/blog-goido-t-namiita-harikae-t-05.jpg",
+   "pill": "施工事例・香芝市",
+   "title": "波板屋根の張り替え工事",
+   "sub": "香芝市五位堂のT様邸で、古くなった波板屋根の張り替えを行いました。",
+   "sec": 3.5
+  },
+  {
+   "photo": "content/works_photos/namiita-yane-harikae-t/blog-goido-t-namiita-harikae-t-11.jpg",
+   "pill": "① 施工前",
+   "title": "長年使われてきた波板の屋根です",
+   "sub": "色があせて、下の木の骨組みも日に焼けていました。",
+   "sec": 4.5
+  },
+  {
+   "photo": "content/works_photos/namiita-yane-harikae-t/blog-goido-t-namiita-harikae-t-03.jpg",
+   "pill": "② 作業中",
+   "title": "屋根と壁がぶつかる所は",
+   "sub": "壁ぎわに水切りの板金を取り付け、雨が中に回らないように仕上げました。",
+   "sec": 4.0
+  },
+  {
+   "photo": "content/works_photos/namiita-yane-harikae-t/blog-goido-t-namiita-harikae-t-14.jpg",
+   "pill": "③ 施工後",
+   "title": "波板は、年数がたつと硬くなっ…",
+   "sub": "割れたり、留め具がゆるんだりしたままにすると、台風などの強い風で飛んでしまうことがあります。",
+   "sec": 4.0
+  }
+ ],
+ "end": {
+  "pill": "点検・お見積りは無料",
+  "title": "小さな工事こそ、お気軽に",
+  "lines": [
+   "「こんなことで頼んでいいのかな？」で大丈夫です。",
+   "創業106年、香芝市の屋根・雨樋・板金の専門店です。",
+   "★ 気になったら、まず無料点検をご利用ください。"
+  ],
+  "note": "お電話・LINE・DM(メッセージ)でどうぞ",
+  "sec": 5.5
+ }
+}

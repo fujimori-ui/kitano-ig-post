@@ -2558,10 +2558,27 @@
    327,
    338,
    369,
-   402
+   402,
+   577,
+   586
   ],
-  "made": {},
-  "checked": "2026-12-31 10:13"
+  "made": {
+   "255_jirei_web_namiita_yane_harikae_t_story": {
+    "id": 577,
+    "url": "https://www.kashiba-yanereform.com/works/namiita-yane-harikae-t/",
+    "title": "波板屋根の張り替え工事（香芝市 T様邸）",
+    "date": "2026-12-31 16:08",
+    "json": "content/story_web_20261231_namiita-yane-harikae-t.json"
+   },
+   "256_jirei_web_kabegiwa_bankin_m_story": {
+    "id": 586,
+    "url": "https://www.kashiba-yanereform.com/works/kabegiwa-bankin-m/",
+    "title": "屋根と外壁のさかい目の板金工事（香芝市 M様邸）",
+    "date": "2026-12-31 16:08",
+    "json": "content/story_web_20261231_kabegiwa-bankin-m.json"
+   }
+  },
+  "checked": "2026-12-31 16:08"
  },
  "rerun": [
   "132_jirei_kabegiwa_amamori_story",
