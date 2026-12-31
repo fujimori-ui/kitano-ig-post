@@ -111,7 +111,12 @@ def main():
                 set_before_after(wid, urls[w["before"]], urls[w["after"]])
                 print("施工事例 Before/After 欄 OK", flush=True)
             except Exception as e:
-                print(f"⚠ 施工事例 Before/After 欄を入れられませんでした: {str(e)[:200]}", flush=True)
+                # XML-RPC は海外(GitHub)からだと 403。REST の acf 欄で入るか試す
+                try:
+                    r = W._req("POST", f"/wp/v2/works/{wid}", json={"acf": {"works-img-before": urls[w["before"]], "works-img-after": urls[w["after"]]}})
+                    print(f"施工事例 Before/After 欄 REST結果 acf={r.get('acf')}", flush=True)
+                except Exception as e2:
+                    print(f"⚠ 施工事例 Before/After 欄を入れられませんでした: {str(e)[:120]} / {str(e2)[:200]}", flush=True)
         if a.get("gbp"):
             try:
                 print("マイビジネス", gbp_post(a, link, urls[a["eye"]]), flush=True)
