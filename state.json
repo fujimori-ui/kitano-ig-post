@@ -858,19 +858,24 @@
    "wp_id": 354
   },
   "132_jirei_kabegiwa_amamori_story": {
-   "date": "2026-11-16 20:50",
-   "media_id": "17934485883421409",
-   "url": "https://www.instagram.com/reel/DfzSZv4DGTY/",
+   "date": "2027-01-02 07:12",
+   "media_id": "18092707124336046",
+   "url": "https://www.instagram.com/reel/Dhq2GU6uL1i/",
    "category": "jirei",
-   "slot": "evening",
+   "slot": "morning",
    "gbp_post": {
-    "name": "accounts/117464630818381172478/locations/1380594875886825358/localPosts/6532011798845528433",
+    "name": "accounts/117464630818381172478/locations/1380594875886825358/localPosts/6580862059238150544",
     "state": "PROCESSING",
-    "url": "https://local.google.com/place?id=6100690049524066194&use=posts&lpsid=CAIQACoeChxtc3BfaDppX1dILUMybWNXaTNNaTU1a1VJdnJn",
-    "date": "2026-11-16 20:50"
+    "url": "https://local.google.com/place?id=6100690049524066194&use=posts&lpsid=CAIQACoeChxtc3BfaDphR0ZBbDFWbnpINXYtd0ZmOE5aLXZB",
+    "date": "2027-01-02 07:12"
    },
    "wp": "https://www.kashiba-yanereform.com/news/ig-132-jirei-kabegiwa-amamori-story/",
-   "wp_id": 356
+   "wp_id": 356,
+   "rerun": true,
+   "first": {
+    "date": "2026-11-16 20:50",
+    "url": "https://www.instagram.com/reel/DfzSZv4DGTY/"
+   }
   },
   "133_jirei_kasagi_tatehira_story": {
    "date": "2026-11-17 07:14",
@@ -2628,7 +2633,6 @@
   "checked": "2027-01-02 02:40"
  },
  "rerun": [
-  "132_jirei_kabegiwa_amamori_story",
   "126_genba_tatedoi_story",
   "136_jirei_mune_tsuminaoshi_story",
   "133_jirei_kasagi_tatehira_story",
